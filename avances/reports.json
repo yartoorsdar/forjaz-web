@@ -229,5 +229,16 @@
     "summary": "Ronda de correcciones: avisos que no tapan nada, vuelos con alas que suenan, cangrejos lejos de los novatos y combos que se pueden terminar.",
     "cover": "img/hud_movil.jpg",
     "chips": []
+  },
+  {
+    "slug": "mediodia-05",
+    "short": "Mediodía del 5",
+    "title": "Mediodía del 5 de diciembre",
+    "date": "5 dic 2026 · mediodía",
+    "order": "2026-12-05T13",
+    "status": "cerrado",
+    "summary": "Estandartes de facción que ondean al viento, carteles de clase al día, música de carga nueva y la versión 0.7.1 publicada en todas partes.",
+    "cover": "img/cartel_guerreros.jpg",
+    "chips": []
   }
 ]
