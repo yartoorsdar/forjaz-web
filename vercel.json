@@ -72,6 +72,11 @@
       "source": "/descargar/android/",
       "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/apk-build25/Forjaz_build25.apk",
       "permanent": false
+    },
+    {
+      "source": "/descargar/multimedia/:archivo",
+      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/marketing-2026-12-05/:archivo",
+      "permanent": false
     }
   ]
 }

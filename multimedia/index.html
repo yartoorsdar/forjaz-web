@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Multimedia · Forjaz</title>
+<meta name="description" content="Vídeos y fotos de Forjaz, grabados dentro del juego.">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+.fh-mm{max-width:1180px;margin:0 auto;padding:26px 16px 40px}
+.fh-mm-tabs{display:flex;justify-content:center;gap:10px;margin:0 0 26px;flex-wrap:wrap}
+.fh-mm-tabs button{font-family:Cinzel,serif;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;padding:.7rem 1.6rem;min-width:150px;cursor:pointer;
+ color:var(--muted);background:var(--stone-2,#1c1712);border:1px solid var(--stone-3,#3a3027);border-radius:4px}
+.fh-mm-tabs button[aria-selected=true]{color:#1a0f03;background:var(--gold-grad);border-color:var(--gold-lo)}
+.fh-mm h2{font-size:1.3rem;color:var(--gold-hi);margin:6px 0 14px;text-align:center}
+.fh-mm-sub{color:var(--muted);text-align:center;margin:-6px 0 18px}
+.fh-mm-vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.fh-mm-v{background:var(--stone-1,#15110d);border:1px solid var(--stone-3,#3a3027);outline:1px solid #000;display:flex;flex-direction:column}
+.fh-mm-v video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
+.fh-mm-v.wide{grid-column:1/-1;max-width:960px;width:100%;justify-self:center}
+.fh-mm-v.wide video{aspect-ratio:16/9}
+.fh-mm-t{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.fh-mm-t h3{font-size:1.02rem;color:var(--gold-hi);margin:0}
+.fh-mm-t p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.fh-mm-t .btn{align-self:flex-start;margin-top:4px}
+.fh-mm-pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-items:start}
+.fh-mm-pg .shot{margin:0;width:100%}
+.fh-mm-pg.tall{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+@media(max-width:520px){.fh-mm-pg.tall{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.fh-mm-vg{grid-template-columns:1fr 1fr;gap:10px}.fh-mm-t{padding:8px}.fh-mm-t h3{font-size:.92rem}.fh-mm-t p{font-size:.8rem}.fh-mm-t .btn{font-size:.7rem;padding:.45rem .6rem}}
+.fh-mm-panel[hidden]{display:none!important}
+.fh-mm-block{margin-bottom:34px}
+</style>
+</head><body>
+<div class="fh-nav"><div class="fh-in">
+  <a class="fh-brand" href="/"><img src="/assets/img/icon-192.png?v=2" alt="" width="38" height="38"><span>Forjaz</span></a>
+  <button class="fh-burger" aria-expanded="false" aria-controls="menu">MENÚ</button>
+  <nav class="fh-links" id="menu" aria-label="Principal">
+    <a href="/#juego">El juego</a><a href="/clases/">Clases</a><a href="/#mundo">Mundo</a><a href="/#arena">Arena</a><a href="/#oficios">Oficios y comercio</a><a href="/#descargar">Descargar</a><a href="/probar/">Probar en Play</a><a href="/#galeria">Galería</a><a href="/multimedia/" aria-current="page">Multimedia</a><a href="/avances/">Avances</a><a href="/changelog/">Changelog</a>
+  </nav>
+</div></div>
+<header class="pagehead"><div class="wrap">
+  <div class="crumbs"><a href="/">Inicio</a> · Multimedia</div>
+  <h1>Multimedia</h1>
+  <p>Vídeos y fotos de Forjaz, todo grabado dentro del juego.</p>
+</div></header>
+<main class="fh-mm">
+<div class="fh-mm-tabs" role="tablist">
+  <button role="tab" id="t-videos" aria-controls="videos" aria-selected="true">Vídeos</button>
+  <button role="tab" id="t-fotos" aria-controls="fotos" aria-selected="false">Fotos</button>
+</div>
+<section class="fh-mm-panel" id="videos" role="tabpanel" aria-labelledby="t-videos">
+  <div class="fh-mm-vg">
+<article class="fh-mm-v wide"><video controls preload="none" playsinline poster="/assets/img/multimedia/trailer_epico.webp?v=1"><source src="/assets/video/multimedia/trailer_epico.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Tráiler de Forjaz</h3><p>Un minuto de juego real: el mundo, las seis clases, los duelos y las mazmorras.</p><a class="btn small iron" href="/descargar/multimedia/Trailer_epico.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/trailer_vertical.webp?v=1"><source src="/assets/video/multimedia/trailer_vertical.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Tráiler en vertical</h3><p>El tráiler en 30 segundos, pensado para el móvil.</p><a class="btn small iron" href="/descargar/multimedia/Trailer_vertical.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_druida.webp?v=1"><source src="/assets/video/multimedia/reel_druida.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>El druida</h3><p>Cinco formas: lechuza, oso, gato, ciervo… y en forma de oso aguanta lo que le echen.</p><a class="btn small iron" href="/descargar/multimedia/Reel_druida.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_brujo.webp?v=1"><source src="/assets/video/multimedia/reel_brujo.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>El brujo</h3><p>Nunca pelea solo: diablillo, coloso, seductora y campeón vil.</p><a class="btn small iron" href="/descargar/multimedia/Reel_brujo.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_cazador.webp?v=1"><source src="/assets/video/multimedia/reel_cazador.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>El cazador</h3><p>Su mascota pelea a su lado y sus trampas hacen el resto.</p><a class="btn small iron" href="/descargar/multimedia/Reel_cazador.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_picaro.webp?v=1"><source src="/assets/video/multimedia/reel_picaro.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>El pícaro</h3><p>Penumbra, venenos y puntos de combo. Nunca lo verás venir.</p><a class="btn small iron" href="/descargar/multimedia/Reel_picaro.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_pvp_guerrero_picaro.webp?v=1"><source src="/assets/video/multimedia/reel_pvp_guerrero_picaro.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Duelo: guerrero contra pícaro</h3><p>Y después, mago contra guerrero. ¿Quién gana?</p><a class="btn small iron" href="/descargar/multimedia/Reel_pvp_guerrero_picaro.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_pvp_clases.webp?v=1"><source src="/assets/video/multimedia/reel_pvp_clases.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Seis clases, una arena</h3><p>Cazador, druida, brujo, mago y guerrero en combate.</p><a class="btn small iron" href="/descargar/multimedia/Reel_pvp_clases.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_como_antes.webp?v=1"><source src="/assets/video/multimedia/reel_como_antes.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Subir de nivel como antes</h3><p>Lento y peligroso: los lobos te pueden matar, y vuelves como alma a por tu cuerpo.</p><a class="btn small iron" href="/descargar/multimedia/Reel_como_antes.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_misiones.webp?v=1"><source src="/assets/video/multimedia/reel_misiones.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Misiones</h3><p>Habla con la gente del pueblo… y prepárate para la mazmorra.</p><a class="btn small iron" href="/descargar/multimedia/Reel_misiones.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_jefes.webp?v=1"><source src="/assets/video/multimedia/reel_jefes.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Jefes de mazmorra</h3><p>El Cráter de Vorthak y el Salón del Rey Hundido.</p><a class="btn small iron" href="/descargar/multimedia/Reel_jefes.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_vuelo.webp?v=1"><source src="/assets/video/multimedia/reel_vuelo.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Rutas de vuelo</h3><p>Cruza Ellandor en grifo blanco o en dragón rojo.</p><a class="btn small iron" href="/descargar/multimedia/Reel_vuelo.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_mundo.webp?v=1"><source src="/assets/video/multimedia/reel_mundo.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Ellandor</h3><p>El bosque de inicio, la ciudad élfica y el palacio en la cumbre.</p><a class="btn small iron" href="/descargar/multimedia/Reel_mundo.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_mono.webp?v=1"><source src="/assets/video/multimedia/reel_mono.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Polimorfia</h3><p>Cuando el mago convierte al guerrero en mono.</p><a class="btn small iron" href="/descargar/multimedia/Reel_mono.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_miedo.webp?v=1"><source src="/assets/video/multimedia/reel_miedo.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Miedo</h3><p>Cuando el brujo te mira mal.</p><a class="btn small iron" href="/descargar/multimedia/Reel_miedo.mp4" download>Descargar HD</a></div></article>
+<article class="fh-mm-v"><video controls preload="none" playsinline poster="/assets/img/multimedia/reel_baile.webp?v=1"><source src="/assets/video/multimedia/reel_baile.mp4?v=1" type="video/mp4"></video><div class="fh-mm-t"><h3>Gestos</h3><p>Ganaste el duelo: ahora baila. Hay 16 gestos para presumir.</p><a class="btn small iron" href="/descargar/multimedia/Reel_baile.mp4" download>Descargar HD</a></div></article>
+  </div>
+</section>
+<section class="fh-mm-panel" id="fotos" role="tabpanel" aria-labelledby="t-fotos" hidden>
+  <div class="fh-mm-block"><h2>Capturas</h2><p class="fh-mm-sub">Toca una foto para verla en grande.</p>
+  <div class="fh-mm-pg" data-gallery>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_brujo_demonios_6.webp?v=1" alt="El brujo y sus demonios" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_cazador_mascota_4.webp?v=1" alt="El cazador y su mascota" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_ciudad_3.webp?v=1" alt="La ciudad élfica" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_druida_formas_2.webp?v=1" alt="Las formas del druida" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_jefe_morgrath_3.webp?v=1" alt="Morgrath, en el Salón del Rey Hundido" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_jefe_vorthak_4.webp?v=1" alt="Vorthak, en su cráter" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_palacio_4.webp?v=1" alt="El palacio de Ellandor" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_pvp_guerrero_picaro_3.webp?v=1" alt="Duelo de guerrero contra pícaro" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_vuelo_dragon_3.webp?v=1" alt="Ruta de vuelo en dragón" width="1280" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/h_vuelo_grifo_3.webp?v=1" alt="Ruta de vuelo en grifo" width="1280" height="720" loading="lazy"></figure>
+  </div></div>
+  <div class="fh-mm-block"><h2>Capturas para el móvil</h2>
+  <div class="fh-mm-pg tall" data-gallery>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_baile_4.webp?v=1" alt="Gestos después del duelo" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_brujo_demonios_6.webp?v=1" alt="El brujo y sus demonios" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_cazador_mascota_4.webp?v=1" alt="El cazador y su mascota" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_druida_formas_4.webp?v=1" alt="Las formas del druida" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_druida_formas_9.webp?v=1" alt="Las formas del druida" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_jefe_morgrath_2.webp?v=1" alt="Morgrath, en el Salón del Rey Hundido" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_jefe_vorthak_3.webp?v=1" alt="Vorthak, en su cráter" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_miedo_5.webp?v=1" alt="El miedo del brujo" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_picaro_sigilo_2.webp?v=1" alt="El pícaro en penumbra" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_poli_mono_1-5.webp?v=1" alt="Polimorfia: un guerrero hecho mono" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_pvp_guerrero_picaro_6.webp?v=1" alt="Duelo de guerrero contra pícaro" width="720" height="1280" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/v_vuelo_grifo_3.webp?v=1" alt="Ruta de vuelo en grifo" width="720" height="1280" loading="lazy"></figure>
+  </div></div>
+  <div class="fh-mm-block"><h2>Carteles</h2>
+  <div class="fh-mm-pg tall" data-gallery>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_01_probadores.webp?v=1" alt="Se buscan probadores" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_02_seis_clases.webp?v=1" alt="Seis clases" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_03_pvp.webp?v=1" alt="Duelos y arena" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_04_druida.webp?v=1" alt="Clase: druida" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_05_brujo.webp?v=1" alt="Clase: brujo" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_06_mundo.webp?v=1" alt="Explora Ellandor" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_07_jefes.webp?v=1" alt="Jefes enormes" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_08_como_antes.webp?v=1" alt="Rol de la vieja escuela" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_09_vuelo.webp?v=1" alt="Rutas de vuelo" width="1080" height="1350" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/multimedia/fotos/flyer_10_mono.webp?v=1" alt="Magos contra acero" width="1080" height="1350" loading="lazy"></figure>
+  </div></div>
+</section>
+</main>
+<div class="fh-foot"><div class="fh-in">
+  <b>FORJAZ</b>
+  <p><a href="/normas/">Normas</a> · <a href="/privacidad/">Privacidad</a> · <a href="/borrar-cuenta/">Borrar cuenta</a> · <a href="/">Inicio</a></p>
+</div></div>
+<script src="/assets/js/site.js?v=2" defer></script>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.fh-mm-tabs button'));
+  function sel(id,push){
+    tabs.forEach(function(b){var on=b.getAttribute('aria-controls')===id;b.setAttribute('aria-selected',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on});
+    if(id!=='videos')[].forEach.call(document.querySelectorAll('#videos video'),function(v){v.pause()});
+    if(push)history.replaceState(null,'','#'+id);
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){sel(b.getAttribute('aria-controls'),true)})});
+  if(location.hash==='#fotos')sel('fotos',false);
+  addEventListener('hashchange',function(){if(location.hash==='#fotos'||location.hash==='#videos')sel(location.hash.slice(1),false)});
+  // un solo vídeo sonando a la vez
+  document.addEventListener('play',function(e){[].forEach.call(document.querySelectorAll('video'),function(v){if(v!==e.target&&!v.muted)v.pause()})},true);
+})();
+</script>
+</body></html>
