@@ -36,7 +36,7 @@ p{margin:.6rem 0}
 .fh-nav::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.55}
 .fh-in{max-width:1120px;margin:0 auto;padding:0 18px}
 .fh-nav .wrap,.fh-nav .fh-in{display:flex;align-items:center;gap:14px;height:100%}
-.fh-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold-hi);font-family:var(--display);font-weight:900;letter-spacing:.14em;font-size:1.05rem;white-space:nowrap}
+.fh-brand{flex-shrink:0;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold-hi);font-family:var(--display);font-weight:900;letter-spacing:.14em;font-size:1.05rem;white-space:nowrap}
 .fh-brand img{width:38px;height:38px;border-radius:6px;border:1px solid var(--gold-lo);box-shadow:0 0 12px rgba(224,102,44,.45)}
 .fh-links{display:flex;gap:2px;margin-left:auto;align-items:center}
 .fh-links a{font-family:var(--display);font-weight:600;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--fg);padding:.5rem .7rem;border-radius:3px;position:relative;white-space:nowrap}
@@ -44,8 +44,8 @@ p{margin:.6rem 0}
 .fh-links a[aria-current]::after,.fh-links a:hover::after{content:"";position:absolute;left:.6rem;right:.6rem;bottom:2px;height:2px;background:var(--gold-grad)}
 .fh-burger{display:none;margin-left:auto;background:linear-gradient(180deg,var(--stone-4),var(--stone-2));color:var(--gold-hi);border:1px solid var(--gold-lo);border-radius:4px;padding:.4rem .7rem;font:700 .8rem var(--display);letter-spacing:.1em;cursor:pointer}
 .fh-nav .wrap,.fh-nav .fh-in{width:100%;max-width:1320px}
-@media(min-width:1121px) and (max-width:1340px){.fh-links a{font-size:.74rem;letter-spacing:.06em;padding:.5rem .5rem}}
-@media(max-width:1120px){
+@media(min-width:1241px) and (max-width:1600px){.fh-links a{font-size:.72rem;letter-spacing:.05em;padding:.5rem .45rem}}
+@media(max-width:1240px){
   .fh-burger{display:block}
   .fh-links{position:absolute;left:0;right:0;top:var(--nav-h);flex-direction:column;align-items:stretch;background:#16120e;border-bottom:2px solid var(--gold-lo);padding:6px 18px 12px;display:none;margin:0}
   .fh-links.open{display:flex}
