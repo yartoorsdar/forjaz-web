@@ -218,5 +218,16 @@
     "summary": "Telas para todos, tintes, botín común y almejas con perlas, criaturas y misiones en la orilla de los lagos, colores de nivel, reportar problemas desde el juego, balance PvP a nivel alto y la versión 0.7.0 publicada.",
     "cover": "img/anfibio.jpg",
     "chips": []
+  },
+  {
+    "slug": "manana-05",
+    "short": "Mañana del 5",
+    "title": "Mañana del 5 de diciembre",
+    "date": "5 dic 2026 · mañana",
+    "order": "2026-12-05T11",
+    "status": "cerrado",
+    "summary": "Ronda de correcciones: avisos que no tapan nada, vuelos con alas que suenan, cangrejos lejos de los novatos y combos que se pueden terminar.",
+    "cover": "img/hud_movil.jpg",
+    "chips": []
   }
 ]
