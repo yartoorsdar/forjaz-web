@@ -101,7 +101,7 @@
   .fh-top .btn{flex:1 1 220px}
 }
 @media(prefers-reduced-motion:reduce){.fh-top-v{display:none}}
-@media(min-width:861px){.fh-top-v{width:128%;max-width:none}}
+@media(min-width:861px){.fh-top-v{object-position:center 30%}}
 .fh-home .fh-foot{margin-top:0}
 .fh-home .fh-dl-meta{font-family:var(--body);font-size:1rem;letter-spacing:0;text-transform:none}
 .fh-gal-g .shot img{object-position:50% 0}
