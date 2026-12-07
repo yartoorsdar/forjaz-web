@@ -240,5 +240,16 @@
     "summary": "Estandartes de facción que ondean al viento, carteles de clase al día, música de carga nueva y la versión 0.7.1 publicada en todas partes.",
     "cover": "img/cartel_guerreros.jpg",
     "chips": []
+  },
+  {
+    "slug": "noche-06",
+    "short": "Noche del 6",
+    "title": "Noche del 6 de diciembre",
+    "date": "6 dic 2026 · noche",
+    "order": "2026-12-06T21",
+    "status": "cerrado",
+    "summary": "Llegan los logros: 57 metas en 9 categorías, títulos, hazañas «Primeros del mundo» anunciadas a todo el servidor y ventana para PC y móvil.",
+    "cover": "img/pc_hazana.jpg",
+    "chips": []
   }
 ]

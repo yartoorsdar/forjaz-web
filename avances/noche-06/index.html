@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Noche del 6 de diciembre · Forjaz</title>
+<meta name="description" content="Llegan los logros: 57 metas en 9 categorías, títulos, hazañas «Primeros del mundo» anunciadas a todo el servidor y ventana para PC y móvil.">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+
+/* Diseño: libro de forja oscuro. Una columna de lectura, cabeceras de sección como placas de hierro con remache, estado por color de brasa. */
+:root{
+  color-scheme: dark;
+  --bg:#110f0d; --panel:#1b1814; --panel-2:#231f1a; --line:#3a3128; --fg:#e9e1d4; --muted:#a99c89;
+  --gold:#d6a64f; --ember:#e0662c; --ok:#6fbf73; --verif:#6aa7d8; --pend:#e3b341; --curso:#e0662c;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 48px;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto}
+a{color:var(--gold)}
+header.hero{margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.2rem);padding-bottom:1.6rem;
+  background:radial-gradient(120% 80% at 50% 0%, #3a1f10 0%, var(--bg) 70%);margin-left:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)))}
+header.hero .wrap{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+h1{font-family:var(--display);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;margin:.3rem 0 .6rem;color:var(--gold);text-wrap:balance}
+h2{font-family:var(--display);font-size:1.35rem;line-height:1.25;margin:0;color:var(--gold);text-wrap:balance}
+h3{font-family:var(--display);font-size:1.05rem;color:var(--fg);margin:1.4rem 0 .4rem;letter-spacing:.02em}
+p{margin:.5rem 0}
+.lead{color:var(--muted);max-width:65ch}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:1.2rem}
+.summary div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem}
+.summary b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--fg)}
+.summary span{font-size:.85rem;color:var(--muted)}
+nav.toc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:1.4rem 0}
+nav.toc h2{font-size:1rem;margin-bottom:.5rem}
+nav.toc ol{margin:0;padding-left:1.4rem;columns:2 260px;column-gap:1.6rem}
+nav.toc li{break-inside:avoid;margin:.15rem 0}
+nav.toc a{text-decoration:none;color:var(--fg)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--gold);text-decoration:underline}
+.tag{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px;border-radius:3px;margin-left:.35rem;vertical-align:2px;border:1px solid currentColor}
+.t-ok{color:var(--ok)} .t-ver{color:var(--verif)} .t-pend{color:var(--pend)}
+section{margin-top:2.6rem;scroll-margin-top:12px}
+.plate{display:flex;align-items:center;gap:.7rem;padding:.65rem .9rem;background:linear-gradient(180deg,#2a241d,#1d1915);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px}
+.plate .rivet{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2d18c,#7a5a24);flex:none}
+.plate .num{font-family:var(--mono);color:var(--muted);font-size:.8rem;margin-left:auto}
+.estado{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:1rem 0}
+.estado>div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:.6rem .85rem;min-width:0}
+.estado h4{margin:0 0 .3rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.estado ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.estado li{margin:.2rem 0}
+.c-ok{--c:var(--ok)} .c-ver{--c:var(--verif)} .c-pend{--c:var(--pend)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin:.8rem 0}
+figure{margin:0 0 10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+.gal figure{margin:0}
+figure img{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.84rem;color:var(--muted);padding:.45rem .6rem;line-height:1.4}
+.tbl{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel-2);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin:.6rem 0}
+.cats span{background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:.15rem .7rem;font-size:.88rem}
+.cats span.star{border-color:var(--ember);color:#f2b48f}
+.note{border-left:3px solid var(--verif);background:var(--panel);padding:.6rem .9rem;border-radius:0 6px 6px 0;margin:.8rem 0;font-size:.95rem}
+.banner{background:#2a1a0f;border:1px solid var(--ember);border-radius:6px;padding:.7rem .9rem;margin:.4rem 0 .8rem;max-width:70ch}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+</style>
+<style>
+.fh-nav{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.fh-nav .fh-in,.fh-foot .fh-in{max-width:1120px;margin:0 auto;padding:0 18px}
+.fh-nav .fh-in{display:flex;align-items:center;gap:14px;height:100%}
+.fh-foot{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:3rem}
+body{background-image:none}
+[hidden]:not([hidden=until-found i]){display:none!important}
+img{max-width:100%}
+</style>
+</head><body>
+<div class="fh-nav"><div class="fh-in">
+  <a class="fh-brand" href="/"><img src="/assets/img/icon-192.png?v=2" alt="" width="38" height="38"><span>Forjaz</span></a>
+  <button class="fh-burger" aria-expanded="false" aria-controls="menu">MENÚ</button>
+  <nav class="fh-links" id="menu" aria-label="Principal">
+    <a href="/#juego">El juego</a><a href="/clases/">Clases</a><a href="/#mundo">Mundo</a><a href="/#arena">Arena</a><a href="/#oficios">Oficios y comercio</a><a href="/#descargar">Descargar</a><a href="/probar/">Probar en Play</a><a href="/#galeria">Galería</a><a href="/multimedia/">Multimedia</a><a href="/avances/" aria-current="page">Avances</a><a href="/changelog/">Changelog</a>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap"><div class="eyebrow">Forjaz · informe de la sesión · 6-dic-2026, noche</div><h1>Logros, títulos y hazañas del mundo</h1>
+<div class="banner">Informe anterior: <a href="https://forjaz.app/avances/mediodia-05/">Mediodía del 5</a>.</div>
+<p class="lead">Llega el sistema de logros: puntos, títulos, hazañas únicas para el primero de todo el servidor, y una ventana pensada para PC y para móvil.</p>
+<div class="summary"><div><b>57</b><span>logros</span></div><div><b>9</b><span>categorías</span></div><div><b>3</b><span>logros seguidos a la vez</span></div><div><b>2236</b><span>pruebas en verde</span></div></div></div></header>
+<div class="wrap"><nav class="toc" aria-label="Índice"><h2>Índice</h2><ol><li><a href="#t1">Logros</a> <span class="tag t-ok">hecho</span></li></ol></nav>
+
+<section id="t1"><div class="plate"><span class="rivet"></span><h2>Logros</h2><span class="num">sistema nuevo</span></div>
+<p>Forjaz ya tiene logros: 57 metas repartidas en categorías que recompensan jugar de todas las formas, desde subir de nivel hasta explorar cada rincón de Ellandor, dominar un oficio o ganar duelos. Cada logro da puntos y algunos otorgan un <b>título</b> que el jugador puede lucir.</p>
+<div class="cats"><span>General</span><span>Clase</span><span>Duelos</span><span>Arena</span><span>Mazmorras</span><span>Exploración</span><span>Oficios</span><span>Curiosidades</span><span class="star">Primeros del mundo</span></div>
+<h3>Primeros del mundo</h3>
+<p>Una categoría especial de <b>hazañas únicas por servidor</b>: solo la consigue el primer jugador que lo logra (el primero en llegar a nivel 25, el primer Guerrero de nivel 25…). Cuando alguien se la lleva, todo el servidor se entera con un anuncio en el chat General y un gran cartel en pantalla.</p>
+<figure><img src="img/pc_hazana.jpg" alt="Llegar a nivel 25 el primero: aviso del logro, cartel de la hazaña y anuncio para todo el servidor en el chat General." loading="lazy"><figcaption>Llegar a nivel 25 el primero: aviso del logro, cartel de la hazaña y anuncio para todo el servidor en el chat General.</figcaption></figure>
+<h3>La ventana de logros</h3>
+<p>En PC se abre con la tecla <b>T</b> o con su botón del micro-menú: puntos totales, filtros (todos, conseguidos, pendientes), categorías a la izquierda y cada logro con su progreso, su recompensa y la fecha en que se consiguió. En el móvil ocupa toda la pantalla, con las categorías como iconos grandes, y al tocar un logro se abre su ficha.</p>
+<div class="gal">
+<figure><img src="img/pc_ventana.jpg" alt="Ventana de logros en PC, categoría General." loading="lazy"><figcaption>Ventana de logros en PC, categoría General.</figcaption></figure>
+<figure><img src="img/movil_ventana.jpg" alt="La misma ventana en el móvil, a pantalla completa." loading="lazy"><figcaption>La misma ventana en el móvil, a pantalla completa.</figcaption></figure>
+</div>
+<figure><img src="img/movil_ficha.jpg" alt="Ficha de un logro en el móvil: puntos, requisito, recompensa, progreso y el botón «Seguir»." loading="lazy"><figcaption>Ficha de un logro en el móvil: puntos, requisito, recompensa, progreso y el botón «Seguir».</figcaption></figure>
+<h3>Seguir logros, aviso y títulos</h3>
+<p>Se pueden <b>seguir hasta 3 logros</b>, que aparecen bajo el seguimiento de misiones con su barra de progreso. Al conseguir uno sale un aviso con su propio sonido. Los títulos ganados se eligen en el panel del personaje y se ven en el marco y en la placa sobre la cabeza.</p>
+<div class="gal">
+<figure><img src="img/movil_aviso.jpg" alt="Aviso de logro conseguido en el móvil, con los logros seguidos a la izquierda." loading="lazy"><figcaption>Aviso de logro conseguido en el móvil, con los logros seguidos a la izquierda.</figcaption></figure>
+<figure><img src="img/pc_titulo.jpg" alt="Elegir título en el panel del personaje; a la derecha, tres logros seguidos." loading="lazy"><figcaption>Elegir título en el panel del personaje; a la derecha, tres logros seguidos.</figcaption></figure>
+</div>
+<p>Además, el gesto <b>«Paso lunar»</b> ahora se gana con su propio logro, y los logros de arena llegarán junto a las arenas de nivel 25 (hasta entonces quedan desactivados).</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>57 logros en 9 categorías, con puntos y títulos como recompensa.</li><li>Hazañas «Primeros del mundo» únicas por servidor, con anuncio en el chat General.</li><li>Ventana en PC (tecla T y micro-menú) y a pantalla completa en móvil, con ficha de cada logro.</li><li>Seguir hasta 3 logros bajo las misiones; aviso con sonido propio.</li><li>Títulos elegibles en el panel del personaje, visibles en marco y placa.</li><li>«Paso lunar» pasa a ser recompensa de su logro.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>En partida: logros al entrar, subida a nivel 25, dos hazañas con su anuncio y un título elegido.</li><li>Capturas de PC y de móvil.</li><li>Todas las pruebas automáticas del juego en verde (2236).</li></ul></div><div class="c-pend"><h4>Pendiente de probar</h4><ul><li>Probarlo en el servidor real con dos jugadores a la vez.</li><li>Ver los puntos de logro al inspeccionar a otro jugador.</li><li>Logros de arena, cuando lleguen las arenas de nivel 25.</li></ul></div></div>
+</section>
+
+</div>
+
+<div class="fh-foot"><div class="fh-in">
+  <b>FORJAZ</b>
+  <p>Juego en desarrollo. Las capturas y textos son del propio proyecto.<br><a href="/avances/">← Todos los avances</a> · <a href="/">Inicio</a></p>
+</div></div>
+<script src="/assets/js/site.js" defer></script>
+</body></html>
