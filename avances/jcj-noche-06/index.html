@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>JcJ: arena 1c1 y campo de batalla 5c5 · Forjaz</title>
-<meta name="description" content="Llega el JcJ: la arena 1c1 con cola puntuada y de práctica, y el primer campo de batalla 5c5, las Canteras de Morvel (Shields contra Hammers), con bono de primera victoria del día, y cada mapa con su pantalla de carga y su música de batalla.">
+<meta name="description" content="Llega el JcJ: la arena 1c1 con cola puntuada y de práctica, y el primer campo de batalla 5c5, las Canteras de Morvel (Shields contra Hammers), con bono de primera victoria del día, pantalla de carga y música propias, marcador discreto y salas de salida cerradas.">
 <meta name="theme-color" content="#110e0b">
 <link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
@@ -99,7 +99,8 @@ img{max-width:100%}
 <li><a href="#t6">Campo de batalla 5c5: Canteras de Morvel</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t7">Primera victoria del día</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t8">Revisión de las rejas y los bordes</a> <span class="tag t-ok">hecho</span></li>
-<li><a href="#t9">Pantalla de carga y música de cada mapa</a> <span class="tag t-ok">hecho</span></li></ol></nav>
+<li><a href="#t9">Pantalla de carga y música de cada mapa</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t11">Marcador discreto, salas cerradas y mascotas que vuelven</a> <span class="tag t-ok">hecho</span></li></ol></nav>
 
 <section id="t1"><div class="plate"><span class="rivet"></span><h2>Concepto: 3 arenas y 3 campos de batalla 5c5</h2><span class="num">diseño</span></div>
 <p>Primero el papel y después el código. Se diseñaron tres arenas y tres campos de batalla pequeños de 5 contra 5, cada uno con su propia idea de juego, sus líneas de visión y su mecánica de terreno. Con el diseño delante se tomaron las decisiones clave:</p>
@@ -178,6 +179,22 @@ img{max-width:100%}
 </div>
 <p>De paso se añadió el icono del botón JcJ del menú inferior y los seis grimorios de Sastrería estrenan icono propio. También se arregló que, si no aceptabas entrar al campo de batalla, la cola seguía apareciendo como activa aunque ya te habían sacado.</p>
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Fondo de carga único para cada mapa.</li><li>Música de batalla propia en cada mapa, en bucle sin corte.</li><li>Icono JcJ y 6 grimorios con icono.</li><li>Cola del campo tras no aceptar.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Entrada real al campo con su pantalla y su música.</li><li>Pantallas en PC y móvil.</li><li>Rechazar y volver a la cola.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Que el equipo escuche y apruebe las dos músicas.</li></ul></div></div>
+</section>
+
+<section id="t11"><div class="plate"><span class="rivet"></span><h2>Marcador discreto, salas cerradas y mascotas que vuelven</h2><span class="num">pulido</span></div>
+<p>El marcador del campo de batalla ocupaba media parte de arriba de la pantalla. Ahora es una tira fina con los recursos de cada bando y sus barras, con un punto que marca tu equipo. Al tocarla se pliega y deja solo el resultado, o se despliega para ver los tres puntos y el botón «Salir»; el juego recuerda cómo lo dejaste. Dentro de una arena o un campo de batalla el seguimiento de misiones se esconde solo, para dejar la pantalla libre.</p>
+<div class="gal">
+<figure><img src="img/marcador_pc.jpg" alt="Marcador del campo en una tira fina arriba a la derecha del centro, con los tres puntos y el botón Salir." loading="lazy"><figcaption>Desplegado en PC.</figcaption></figure>
+<figure><img src="img/marcador_plegado.jpg" alt="Marcador plegado: solo la línea con los recursos de cada bando." loading="lazy"><figcaption>Plegado: solo el resultado.</figcaption></figure>
+<figure><img src="img/marcador_movil.jpg" alt="El marcador en el móvil, pequeño y arriba en el centro." loading="lazy"><figcaption>En el móvil.</figcaption></figure>
+</div>
+<p>Las salas de salida tenían los muros tan bajos que desde dentro se veía todo el mapa por encima, y al pasillo del Foso le faltaba media pared al fondo. Ahora los muros llegan a la altura de las torres y del arco de la reja, el fondo del pasillo está cerrado y las bases tienen luz de antorchas.</p>
+<div class="gal">
+<figure><img src="img/sala_campo_antes_despues.jpg" alt="Antes y después de la base del campo: muros bajos con el mapa asomando, y muros altos hasta las torres." loading="lazy"><figcaption>Base de las Canteras: antes y después.</figcaption></figure>
+<figure><img src="img/sala_foso_antes_despues.jpg" alt="Antes y después del fondo del pasillo del Foso: un hueco abierto, y la pared cerrada." loading="lazy"><figcaption>Fondo del pasillo del Foso: antes y después.</figcaption></figure>
+</div>
+<p>Y las mascotas: si tenías tu mascota o tu demonio fuera cuando caíste, vuelve a tu lado viva al revivir, aunque hubiera muerto antes que tú. Solo la que retiraste a mano se queda guardada.</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Marcador minimalista y plegable.</li><li>Misiones ocultas en arena y campo.</li><li>Salas de salida cerradas.</li><li>Mascotas y demonios vuelven vivos.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Marcador desplegado, plegado y en móvil dentro de un campo real.</li><li>Fotos desde las cuatro salas.</li><li>Demonio muerto antes que el Brujo: vuelve vivo al revivir.</li><li>Pruebas automáticas de la regla.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probarlo con mascota de Cazador en una partida real.</li></ul></div></div>
 </section>
 
 </div>
