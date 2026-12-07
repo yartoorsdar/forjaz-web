@@ -255,12 +255,12 @@
   {
     "slug": "jcj-noche-06",
     "short": "JcJ, noche del 6",
-    "title": "JcJ: arena 1c1 y campos de batalla",
+    "title": "JcJ: arena 1c1 y campo de batalla 5c5",
     "date": "6 dic 2026 · noche",
     "order": "2026-12-06T23",
     "status": "cerrado",
-    "summary": "Llega el JcJ: concepto de 3 arenas y 3 campos 5c5, el Foso de las Raíces y las Canteras de Morvel con rejas y «Listo», y la arena 1c1 jugable con cola puntuada y de práctica.",
-    "cover": "img/arena_fight_pc.jpg",
+    "summary": "Llega el JcJ: la arena 1c1 con cola puntuada y de práctica, y el primer campo de batalla 5c5, las Canteras de Morvel (Shields contra Hammers), con bono de primera victoria del día.",
+    "cover": "img/bg_marcador_pc.jpg",
     "chips": []
   }
 ]

@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>JcJ: arena 1c1 y campos de batalla · Forjaz</title>
-<meta name="description" content="Llega el JcJ: concepto de 3 arenas y 3 campos 5c5, el Foso de las Raíces y las Canteras de Morvel con rejas y «Listo», y la arena 1c1 jugable con cola puntuada y de práctica.">
+<title>JcJ: arena 1c1 y campo de batalla 5c5 · Forjaz</title>
+<meta name="description" content="Llega el JcJ: la arena 1c1 con cola puntuada y de práctica, y el primer campo de batalla 5c5, las Canteras de Morvel (Shields contra Hammers), con bono de primera victoria del día.">
 <meta name="theme-color" content="#110e0b">
 <link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
@@ -89,14 +89,16 @@ img{max-width:100%}
 
 <header class="hero"><div class="wrap"><div class="eyebrow">Forjaz · informe de la sesión · 6-dic-2026, noche (2.ª parte)</div><h1>Llega el JcJ: arena 1c1 y campos de batalla</h1>
 <div class="banner">Informe anterior: <a href="https://forjaz.app/avances/noche-06/">Noche del 6 · Logros</a>.</div>
-<p class="lead">Empieza el juego jugador contra jugador «de verdad»: un concepto completo de arenas y campos de batalla 5 contra 5, los dos primeros mapas construidos con rejas de salida al estilo clásico, y la arena 1 contra 1 ya jugable con cola puntuada, cola de práctica e índice de clasificación.</p>
-<div class="summary"><div><b>3 + 3</b><span>arenas y campos 5c5 diseñados</span></div><div><b>2</b><span>mapas construidos</span></div><div><b>30 s</b><span>tras la reja, o «Listo» de los dos</span></div><div><b>2253</b><span>pruebas en verde</span></div></div></div></header>
+<p class="lead">Empieza el juego jugador contra jugador «de verdad»: un concepto completo de arenas y campos de batalla 5 contra 5, los dos primeros mapas construidos con rejas de salida al estilo clásico, la arena 1 contra 1 jugable con cola puntuada, cola de práctica e índice, y el primer campo de batalla 5 contra 5: las Canteras de Morvel.</p>
+<div class="summary"><div><b>3 + 3</b><span>arenas y campos 5c5 diseñados</span></div><div><b>2</b><span>mapas construidos</span></div><div><b>30 s</b><span>tras la reja, o «Listo» de los dos</span></div><div><b>2265</b><span>pruebas en verde</span></div></div></div></header>
 <div class="wrap"><nav class="toc" aria-label="Índice"><h2>Índice</h2><ol>
 <li><a href="#t1">Concepto: 3 arenas y 3 campos 5c5</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t2">Foso de las Raíces y Canteras de Morvel</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t3">Rejas de salida con «Listo»</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t4">Arena 1c1 jugable</a> <span class="tag t-ver">por probar a dos</span></li>
-</ol></nav>
+<li><a href="#t6">Campo de batalla 5c5: Canteras de Morvel</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t7">Primera victoria del día</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t8">Revisión de las rejas y los bordes</a> <span class="tag t-ok">hecho</span></li></ol></nav>
 
 <section id="t1"><div class="plate"><span class="rivet"></span><h2>Concepto: 3 arenas y 3 campos de batalla 5c5</h2><span class="num">diseño</span></div>
 <p>Primero el papel y después el código. Se diseñaron tres arenas y tres campos de batalla pequeños de 5 contra 5, cada uno con su propia idea de juego, sus líneas de visión y su mecánica de terreno. Con el diseño delante se tomaron las decisiones clave:</p>
@@ -135,6 +137,36 @@ img{max-width:100%}
 <p>Dentro, el combate es a muerte durante un máximo de 5 minutos; si se acaba el tiempo gana quien conserve más vida. Se puede <b>abandonar</b> (cuenta como derrota). El índice sigue un sistema tipo Elo que se mueve más en las 10 primeras partidas. Nadie pierde durabilidad, y al acabar cada jugador <b>vuelve al sitio exacto donde estaba</b>.</p>
 <figure><img src="img/arena_fight_pc.jpg" alt="Combate en el Foso con las rejas abiertas, el tiempo restante y el botón Abandonar." loading="lazy"><figcaption>Rejas abiertas: tiempo restante y «Abandonar».</figcaption></figure>
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Colas puntuada y de práctica (solo nivel 25).</li><li>Emparejamiento por índice, con margen que se abre al esperar.</li><li>Aviso de partida, rejas, combate de 5 min y resultado.</li><li>Índice, partidas y victorias guardados con el personaje.</li><li>Vuelta al sitio de antes; todas las piezas se mueven y escalan en PC y móvil.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>2253 pruebas automáticas en verde (11 nuevas de arena).</li><li>En partida: rechazo a nivel 1, entrada en la cola a nivel 25, ventana, preparación y combate.</li><li>Capturas en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente de probar</h4><ul><li>Una partida completa entre dos jugadores reales.</li><li>Primera victoria del día, clasificación pública y temporadas.</li><li>Icono propio del botón JcJ.</li></ul></div></div>
+</section>
+
+<section id="t6"><div class="plate"><span class="rivet"></span><h2>Campo de batalla 5c5: Canteras de Morvel</h2><span class="num">sistema nuevo</span></div>
+<p>Ya se puede jugar el primer <b>campo de batalla</b>: <b>Shields contra Hammers</b>, siempre (nadie cambia de bando para llenar una partida). Hay tres puntos —la Fragua vieja, el Pozo de cristal y la Torre del vigía—; quedarse 6 segundos solo en uno lo captura, y cada punto que tienes suma recursos. Gana quien llega a 1000. Se entra desde la ventana <b>JcJ</b>, desde nivel 10, en dos tramos (10-19 y 20-25).</p>
+<div class="gal">
+<figure><img src="img/bg_ventana_movil.jpg" alt="Ventana JcJ en el móvil con las arenas y el botón Canteras de Morvel 5c5." loading="lazy"><figcaption>Ventana JcJ en el móvil: arenas, campo 5c5 y aviso de la primera victoria del día.</figcaption></figure>
+<figure><img src="img/bg_aviso_pc.jpg" alt="Aviso de campo de batalla listo en PC con Entrar y Salir de la cola." loading="lazy"><figcaption>«¡Tu campo de batalla está listo!» en PC.</figcaption></figure>
+<figure><img src="img/bg_rejas_movil.jpg" alt="Sala de salida tras la reja con la cuenta atrás y el botón Listo." loading="lazy"><figcaption>Tras la reja del fortín: cuenta atrás y «¡Listo!».</figcaption></figure>
+<figure><img src="img/bg_marcador_movil.jpg" alt="Marcador del campo en el móvil con los recursos y el porcentaje de captura de cada punto." loading="lazy"><figcaption>Marcador en el móvil: recursos y captura en curso de cada punto.</figcaption></figure>
+</div>
+<p>La partida empieza con al menos 3 por bando y crece hasta 5c5: quien llega tarde entra en el hueco libre. Al morir no hay cadáver: se vuelve cada 20 segundos en el cementerio del punto propio más cercano. Al acabar, todos vuelven a donde estaban.</p>
+<p><b>Relleno con IA</b>: si falta gente, rivales y aliados controlados por la IA ocupan las plazas vacías, con el nivel medio de los jugadores, y se apartan cuando entra una persona. Solo se activa en servidores de pruebas locales; el servidor público no lo usa, para no gastar recursos. Las partidas con IA dan la mitad de puntos.</p>
+<figure><img src="img/bg_marcador_pc.jpg" alt="Marcador del campo en PC durante el combate." loading="lazy"><figcaption>Marcador en PC durante el combate.</figcaption></figure>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Cola por tramo y facción, aviso, rejas con «Listo», puntos, recursos, oleadas y final.</li><li>Entrada tardía hasta 5c5.</li><li>Relleno con IA solo en local, con nivel ajustado.</li><li>Marcador movible en PC y móvil.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>2265 pruebas en verde (12 nuevas).</li><li>Partida completa con IA: entrada, rejas, capturas por los dos bandos, final, cartel y vuelta a casa.</li><li>Capturas en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Una partida con jugadores reales en el servidor.</li><li>Igualar a todos al nivel alto del tramo.</li><li>Los otros dos campos y las otras dos arenas.</li></ul></div></div>
+</section>
+
+<section id="t7"><div class="plate"><span class="rivet"></span><h2>Primera victoria del día</h2><span class="num">recompensa</span></div>
+<p>La primera victoria de cada día en la <b>arena puntuada</b> y la primera en el <b>campo de batalla</b> dan <b>+50 puntos de arena</b> extra, cada una por su lado. La ventana JcJ avisa en verde mientras siga pendiente.</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Bono diario por modo, guardado con el personaje.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Pruebas del cambio de día.</li><li>Aviso en la ventana JcJ.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Cobrarlo en una partida real a dos.</li></ul></div></div>
+</section>
+
+<section id="t8"><div class="plate"><span class="rivet"></span><h2>Revisión de las rejas y los bordes</h2><span class="num">arreglos</span></div>
+<p>En el Foso de las Raíces, una gran roca del decorado asomaba por la reja de salida y la tapaba (y además se podía atravesar), un muro de la sala sobresalía hacia la arena y quedaban huecos a los lados del marco. Ahora las rocas se apartan solas de las salas, los muros cierran bien y una fachada de piedra tapa los lados.</p>
+<div class="gal">
+<figure><img src="img/foso_reja_arena.jpg" alt="Reja del Foso vista desde la arena, despejada y con la fachada cerrando los lados." loading="lazy"><figcaption>La reja desde la arena: despejada.</figcaption></figure>
+<figure><img src="img/foso_reja_sala.jpg" alt="Reja vista desde dentro de la sala de espera." loading="lazy"><figcaption>Desde la sala de espera.</figcaption></figure>
+<figure><img src="img/foso_reja_lado.jpg" alt="Reja y fachada vistas de lado." loading="lazy"><figcaption>De lado: sin huecos.</figcaption></figure>
+</div>
+<p>También se revisaron los dos mapas paso a paso con el tamaño de un personaje, incluso saltando: con las rejas cerradas nadie sale de su sala ni de su fortín, nadie puede salirse del mapa y con las rejas abiertas se llega a todos los puntos, cementerios y bases. La IA del campo ya sale por la puerta de su fortín (antes se quedaba pegada al muro), y las banderas de los puntos tienen el tamaño correcto.</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Reja del Foso despejada y bordes cerrados.</li><li>Banderas de los puntos corregidas.</li><li>Cartel de resultado visible 6 s.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Recorrido automático de los dos mapas sin fugas.</li><li>Fotos de las cuatro rejas y de los tres puntos.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Que lo recorran los testers.</li></ul></div></div>
 </section>
 
 </div>
