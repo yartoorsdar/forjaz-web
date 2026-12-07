@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>JcJ: arena 1c1 y campo de batalla 5c5 · Forjaz</title>
-<meta name="description" content="Arena 1c1 y campo de batalla 5c5 con colas, rejas de salida, pantallas de carga y música propias, y barras nuevas en PC: teclado numérico, mini barra con los objetos usables y formas del Druida con Shift.">
+<meta name="description" content="Arena 1c1 y campo de batalla 5c5 con colas, rejas de salida, pantallas de carga y música propias, barras nuevas en PC, venenos del Pícaro como auras y un brillo de hechizos coherente en las seis clases.">
 <meta name="theme-color" content="#110e0b">
 <link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
@@ -102,7 +102,9 @@ img{max-width:100%}
 <li><a href="#t9">Pantalla de carga y música de cada mapa</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t11">Marcador discreto, salas cerradas y mascotas que vuelven</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t12">Mini barra de objetos y música antes de salir a pelear</a> <span class="tag t-ok">hecho</span></li>
-<li><a href="#t13">Barras nuevas en PC y formas con Shift</a> <span class="tag t-ok">hecho</span></li></ol></nav>
+<li><a href="#t13">Barras nuevas en PC y formas con Shift</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t14">Venenos a la vista y brillo de hechizos en las 6 clases</a> <span class="tag t-ok">hecho</span></li>
+</ol></nav>
 
 <section id="t1"><div class="plate"><span class="rivet"></span><h2>Concepto: 3 arenas y 3 campos de batalla 5c5</h2><span class="num">diseño</span></div>
 <p>Primero el papel y después el código. Se diseñaron tres arenas y tres campos de batalla pequeños de 5 contra 5, cada uno con su propia idea de juego, sus líneas de visión y su mecánica de terreno. Con el diseño delante se tomaron las decisiones clave:</p>
@@ -172,6 +174,7 @@ img{max-width:100%}
 <p>También se revisaron los dos mapas paso a paso con el tamaño de un personaje, incluso saltando: con las rejas cerradas nadie sale de su sala ni de su fortín, nadie puede salirse del mapa y con las rejas abiertas se llega a todos los puntos, cementerios y bases. La IA del campo ya sale por la puerta de su fortín (antes se quedaba pegada al muro), y las banderas de los puntos tienen el tamaño correcto.</p>
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Reja del Foso despejada y bordes cerrados.</li><li>Banderas de los puntos corregidas.</li><li>Cartel de resultado visible 6 s.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Recorrido automático de los dos mapas sin fugas.</li><li>Fotos de las cuatro rejas y de los tres puntos.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Que lo recorran los testers.</li></ul></div></div>
 </section>
+
 <section id="t9"><div class="plate"><span class="rivet"></span><h2>Pantalla de carga y música de cada mapa</h2><span class="num">presentación</span></div>
 <p>Cada arena y cada campo de batalla tiene ahora su propia pantalla de carga al entrar, con un fondo pintado solo para ese mapa, su nombre en grande y una frase que lo presenta. Y cada uno suena con su propia música de batalla: épica y orquestal como el resto del juego, pero hecha para pelear, y preparada para repetirse sin que se note dónde vuelve a empezar.</p>
 <div class="gal">
@@ -212,7 +215,6 @@ img{max-width:100%}
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Mini barra de objetos centrada en PC; formas del Druida encima.</li><li>Música de carga del menú en arenas y campos.</li><li>Dos canciones nuevas de pre-salida (arena y campo).</li><li>Fundidos suaves entre carga, espera y batalla.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil.</li><li>Partida de arena real: carga → espera → batalla, con el cambio de canción al abrirse las rejas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Ver la barra de formas con un Druida que ya tenga sus formas.</li><li>Escuchar la canción de espera del campo dentro de una partida real.</li></ul></div></div>
 </section>
 
-
 <section id="t13"><div class="plate"><span class="rivet"></span><h2>Barras nuevas en PC y formas con Shift</h2><span class="num">interfaz</span></div>
 <p>La barra de hechizos de PC pasa a tener 12 casillas y se juega con el teclado numérico: del 1 al 9, el 0, el punto y el guion. Encima queda una mini barra de 9 casillas, siempre visible, que se usa con la fila de números de arriba del teclado. Los abalorios, artefactos y piedras usables del equipo ya no tienen barra aparte: se colocan solos en la mini barra (en el móvil, en el anillo del joystick). La barra de formas del Druida va encima con el rótulo «Shift +»: Shift 1 a 5 cambian de forma y Shift 6 vuelve a la forma natural. Los puntos de combo y la energía vil suben un poco para no taparla.</p>
 <div class="gal">
@@ -224,6 +226,19 @@ img{max-width:100%}
 <figure><img src="img/muro_cerrado_campo.jpg" alt="Ocho vistas desde el centro de la sala de salida del campo, todas cerradas." loading="lazy"><figcaption>La sala de salida vista en ocho direcciones: cerrada.</figcaption></figure>
 </div>
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Barra de 12 casillas con el teclado numérico.</li><li>Mini barra 1-9 siempre visible con los objetos usables.</li><li>Fuera la barra de objetos y las teclas F1-F5.</li><li>Formas del Druida con Shift 1-6 y rótulo «Shift +».</li><li>Puntos de combo y energía vil por encima de las formas.</li><li>Salas de salida cerradas y música sin silencios.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil con un Druida de nivel 25.</li><li>Shift+2 pasa a Gato y Shift+6 vuelve a la forma natural.</li><li>Los objetos cambian de sitio al pasar de PC a móvil y vuelven.</li><li>Rayos y fotos en las cuatro salas de salida.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probarlo en un teléfono real.</li></ul></div></div>
+</section>
+
+<section id="t14"><div class="plate"><span class="rivet"></span><h2>Venenos a la vista y brillo de hechizos en las 6 clases</h2><span class="num">interfaz y combate</span></div>
+<p>Los venenos de las dagas del Pícaro ya no son una línea de texto: salen como iconos de aura junto a tu retrato, uno por daga, con el icono de la dosis, un barrido de los 30 minutos y los minutos que quedan. Al pasar el ratón (o tocarlos en el móvil) se abre su ficha con la daga, el tiempo y lo que hace. Aplicar un veneno ahora tarda 1,5 segundos con su barra, se corta si te mueves, y el personaje hace el mismo gesto que al invocar la montura.</p>
+<div class="gal">
+<figure><img src="img/veneno_barra_1_5s.jpg" alt="Pícaro aplicando un veneno con la barra «Aplicando veneno» y el icono del veneno junto al retrato." loading="lazy"><figcaption>Barra de 1,5 s al aplicar un veneno y su icono de aura con los minutos.</figcaption></figure>
+<figure><img src="img/veneno_ficha_movil.jpg" alt="Interfaz de móvil con la ficha del veneno fulminante: daga derecha, 30 minutos y su descripción." loading="lazy"><figcaption>Móvil: la ficha del veneno, ordenada (título, daga y tiempo, descripción).</figcaption></figure>
+</div>
+<p>El brillo dorado de la barra («este hechizo está reforzado ahora») sigue la misma regla en las seis clases: solo se enciende en los hechizos que un talento o un efecto refuerza en ese momento (de uno a tres hechizos concretos) y nunca por estados que duran todo el combate, como una forma del Druida o el sigilo. Así el Brujo ve brillar Calcinar, Sangría vital e Invocar demonio al usar Desatar energía vil, el Guerrero ve Golpe ejecutor con el rival bajo de vida, el Cazador Disparo letal, el Mago Pica glacial contra un objetivo congelado, el Pícaro Doble aguijón con su veneno puesto y el Druida Mordisco desgarrador con el Despertar del gran oso. Además, los hechizos de la mini barra no brillaban nunca: ya lo hacen.</p>
+<div class="gal">
+<figure><img src="img/brillo_brujo_desatada.jpg" alt="Brujo con tres hechizos de la barra con marco dorado brillante tras usar Desatar energía vil." loading="lazy"><figcaption>Brujo: Desatar energía vil enciende justo los tres hechizos que refuerza.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Venenos como iconos de aura con barrido, minutos y ficha.</li><li>Ficha de móvil ordenada.</li><li>Aplicar veneno: 1,5 s, validado por el servidor, con el gesto de invocar montura.</li><li>Una sola regla de brillo para las 6 clases.</li><li>Brillo también en la mini barra.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Prueba en el juego con las seis clases y los tres caminos de cada una: 39 casos de 39 bien (los que deben brillar brillan y los generales no).</li><li>Capturas en PC y móvil de los venenos y su ficha.</li><li>Tests de la regla del brillo en verde.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Los refuerzos del ataque automático no tienen botón en la barra, así que no se ven brillar.</li><li>Probarlo en un teléfono real.</li></ul></div></div>
 </section>
 
 </div>
