@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Macros, actitudes, entrada con correo y una interfaz más cuidada · Forjaz</title>
+<meta name="description" content="Marcos con el escudo de cada facción, macros estilo WoW, actitudes del Guerrero, entrada con correo, teclado propio de móvil, instructores, castillo en lo alto, calidad gráfica automática y carcaj de flechas mágicas. Llega en la próxima versión.">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+
+
+/* Diseño: libro de forja oscuro. Una columna de lectura, cabeceras de sección como placas de hierro con remache, estado por color de brasa. */
+:root{
+  color-scheme: dark;
+  --bg:#110f0d; --panel:#1b1814; --panel-2:#231f1a; --line:#3a3128; --fg:#e9e1d4; --muted:#a99c89;
+  --gold:#d6a64f; --ember:#e0662c; --ok:#6fbf73; --verif:#6aa7d8; --pend:#e3b341;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;margin:0;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 48px;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto}
+a{color:var(--gold)}
+header.hero{margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.2rem);padding-bottom:1.6rem;
+  background:radial-gradient(120% 80% at 50% 0%, #3a1f10 0%, var(--bg) 70%);margin-left:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)))}
+header.hero .wrap{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+h1{font-family:var(--display);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;margin:.3rem 0 .6rem;color:var(--gold);text-wrap:balance}
+h2{font-family:var(--display);font-size:1.35rem;line-height:1.25;margin:0;color:var(--gold);text-wrap:balance}
+h3{font-family:var(--display);font-size:1.05rem;color:var(--fg);margin:1.4rem 0 .4rem;letter-spacing:.02em}
+p{margin:.5rem 0}
+.lead{color:var(--muted);max-width:65ch}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:1.2rem}
+.summary div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem}
+.summary b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--fg)}
+.summary span{font-size:.85rem;color:var(--muted)}
+nav.toc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:1.4rem 0}
+nav.toc h2{font-size:1rem;margin-bottom:.5rem}
+nav.toc ol{margin:0;padding-left:1.4rem;columns:2 260px;column-gap:1.6rem}
+nav.toc li{break-inside:avoid;margin:.15rem 0}
+nav.toc a{text-decoration:none;color:var(--fg)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--gold);text-decoration:underline}
+.tag{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px;border-radius:3px;margin-left:.35rem;vertical-align:2px;border:1px solid currentColor}
+.t-ok{color:var(--ok)} .t-ver{color:var(--verif)} .t-pend{color:var(--pend)}
+section{margin-top:2.6rem;scroll-margin-top:12px}
+.plate{display:flex;align-items:center;gap:.7rem;padding:.65rem .9rem;background:linear-gradient(180deg,#2a241d,#1d1915);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px}
+.plate .rivet{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2d18c,#7a5a24);flex:none}
+.plate .num{font-family:var(--mono);color:var(--muted);font-size:.8rem;margin-left:auto}
+.estado{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:1rem 0}
+.estado>div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:.6rem .85rem;min-width:0}
+.estado h4{margin:0 0 .3rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.estado ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.estado li{margin:.2rem 0}
+.c-ok{--c:var(--ok)} .c-ver{--c:var(--verif)} .c-pend{--c:var(--pend)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin:.8rem 0}
+figure{margin:0 0 10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+.gal figure{margin:0}
+figure img{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.84rem;color:var(--muted);padding:.45rem .6rem;line-height:1.4}
+.tbl{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel-2);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.banner{background:#2a1a0f;border:1px solid var(--ember);border-radius:6px;padding:.7rem .9rem;margin:.4rem 0 .8rem;max-width:70ch}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+
+</style>
+<style>
+.fh-nav{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.fh-nav .fh-in,.fh-foot .fh-in{max-width:1120px;margin:0 auto;padding:0 18px}
+.fh-nav .fh-in{display:flex;align-items:center;gap:14px;height:100%}
+.fh-foot{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:3rem}
+body{background-image:none}
+[hidden]:not([hidden=until-found i]){display:none!important}
+img{max-width:100%}
+</style>
+</head><body>
+<div class="fh-nav"><div class="fh-in">
+  <a class="fh-brand" href="/"><img src="/assets/img/icon-192.png?v=2" alt="" width="38" height="38"><span>Forjaz</span></a>
+  <button class="fh-burger" aria-expanded="false" aria-controls="menu">MENÚ</button>
+  <nav class="fh-links" id="menu" aria-label="Principal">
+    <a href="/#juego">El juego</a><a href="/clases/">Clases</a><a href="/#mundo">Mundo</a><a href="/#arena">Arena</a><a href="/#oficios">Oficios y comercio</a><a href="/#descargar">Descargar</a><a href="/probar/">Probar en Play</a><a href="/#galeria">Galería</a><a href="/multimedia/">Multimedia</a><a href="/avances/" aria-current="page">Avances</a><a href="/changelog/">Changelog</a>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap"><div class="eyebrow">Forjaz · informe de la sesión · 7-dic-2026, tarde</div><h1>Macros, actitudes, entrada con correo y una interfaz más cuidada</h1>
+<div class="banner">Informe anterior: <a href="/avances/jcj-noche-06/">JcJ, noche del 6</a>. Todo lo de este informe llega en la próxima versión: aún no está publicado.</div>
+<p class="lead">Tarde de mejoras del juego: marcos de unidad con el escudo de cada facción, macros como las de los clásicos, las tres actitudes del Guerrero, entrada con correo y código, un teclado propio para el móvil, instructores de clase con talentos fijos, guardias que indican destinos, un castillo en lo alto con su calzada, calidad gráfica automática y el carcaj con flechas mágicas del Cazador.</p>
+<div class="summary"><div><b>11</b><span>bloques de mejoras</span></div><div><b>2384</b><span>pruebas en verde</span></div><div><b>PC y móvil</b><span>revisado en las dos interfaces</span></div></div></div></header>
+<div class="wrap"><nav class="toc" aria-label="Índice"><h2>Índice</h2><ol><li><a href="#s1">Marcos de unidad, retrato y auras</a> <span class="tag t-ok">hecho</span></li><li><a href="#s2">Disposición del HUD, menú y rueda de gestos</a> <span class="tag t-ok">hecho</span></li><li><a href="#s3">Macros estilo WoW con foco</a> <span class="tag t-ok">hecho</span></li><li><a href="#s4">Actitudes del Guerrero</a> <span class="tag t-ok">hecho</span></li><li><a href="#s5">Entrar con correo y código</a> <span class="tag t-ok">hecho</span></li><li><a href="#s6">Teclado propio en pantalla (móvil)</a> <span class="tag t-ok">hecho</span></li><li><a href="#s7">Instructores, talentos fijos, guardias y rastreo</a> <span class="tag t-ok">hecho</span></li><li><a href="#s8">Castillo en lo alto y su calzada</a> <span class="tag t-ok">hecho</span></li><li><a href="#s9">Gráficos: calidad automática, sombras, viento y niebla</a> <span class="tag t-ok">hecho</span></li><li><a href="#s10">Carcaj con flechas mágicas</a> <span class="tag t-ok">hecho</span></li><li><a href="#s11">Ventana JcJ, botones del minimapa, sonidos de logros y vecinos</a> <span class="tag t-ok">hecho</span></li></ol></nav>
+<section id="s1"><div class="plate"><span class="rivet"></span><h2>Marcos de unidad, retrato y auras</h2><span class="num">interfaz</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Los marcos del jugador y del objetivo estrenan una placa oscura que cubre todo el conjunto: el GS va en su propia placa centrada sobre el retrato, el nivel en un rombo abajo al centro y el nombre y las líneas de clase y defensas quedan dentro. En lugar de la calavera, ahora lleva el <b>escudo de la facción</b>: la placa se tiñe de azul (Shields) o rojo (Hammers) con el escudo como marca de agua tenue, y las criaturas sin facción no llevan nada. Los enemigos triviales se marcan en gris, como en los clásicos, las filas de auras se centran y las que lanzas tú sobre otra unidad llevan borde dorado y son algo más grandes. La mascota tiene placa propia con retrato circular y barra de órdenes centrada, y el retrato se rehace solo cuando el modelo cambia.</p><div class="gal"><figure><img src="img/marco_zoom.jpg" alt="Marco del jugador con placa de facción, GS y rombo de nivel." loading="lazy"><figcaption>Marco del jugador con placa de facción, GS y rombo de nivel.</figcaption></figure><figure><img src="img/marco_shields.jpg" alt="Cazador de Shields en PC con el marco nuevo." loading="lazy"><figcaption>Cazador de Shields en PC con el marco nuevo.</figcaption></figure><figure><img src="img/marco_movil.jpg" alt="El mismo marco en el móvil." loading="lazy"><figcaption>El mismo marco en el móvil.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Placa con escudo de facción teñida por bando.</li><li>GS y nivel recolocados; gris para enemigos triviales.</li><li>Auras propias con borde dorado; placa de la mascota.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil de Shields, Hammers, objetivo, mascota y enemigo trivial.</li><li>Retrato rehecho sin recargar la escena.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Verlo con rivales reales en la arena.</li></ul></div></div></section>
+<section id="s2"><div class="plate"><span class="rivet"></span><h2>Disposición del HUD, menú y rueda de gestos</h2><span class="num">interfaz</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>La disposición de fábrica en PC se ha ordenado: barra grande abajo sobre la de experiencia, mini barra justo encima, formas del Druida a su izquierda, bolsas y botón de menú abajo a la derecha. El antiguo micro-menú es ahora un botón «≡» con desplegable (hacia arriba en PC, junto al minimapa en móvil) y los gestos salen a un botón <b>«Gestos»</b> junto al chat con una <b>rueda rápida</b> (mantén V, desliza al gesto y suelta). La barra de ataque automático se ensancha y ya se puede mover en Personalizar. En PC un hechizo solo se arrastra con Shift (o con Personalizar abierto), así que el clic normal siempre lanza, y hay un perfil de teclas «clásico» de serie (1-0 y mini barra F1-F9, formas con Shift + número) junto al anterior «numérico».</p><div class="gal"><figure><img src="img/hud_rueda.jpg" alt="Rueda de gestos en PC." loading="lazy"><figcaption>Rueda de gestos en PC.</figcaption></figure><figure><img src="img/hud_rueda_movil.jpg" alt="Rueda de gestos en el móvil." loading="lazy"><figcaption>Rueda de gestos en el móvil.</figcaption></figure><figure><img src="img/hud_movil.jpg" alt="Menú desplegable en el móvil, junto al minimapa." loading="lazy"><figcaption>Menú desplegable en el móvil, junto al minimapa.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Disposición nueva de barras en PC.</li><li>Menú «≡» con desplegable y botón «Gestos» con rueda (tecla V).</li><li>Arrastrar con Shift; perfiles de teclas «clásico» y «numérico».</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil de menú y rueda.</li><li>Pruebas automáticas de las reglas de teclas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probar las posiciones guardadas de los jugadores (se reinician una vez).</li></ul></div></div></section>
+<section id="s3"><div class="plate"><span class="rivet"></span><h2>Macros estilo WoW con foco</h2><span class="num">sistema nuevo</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Llegan las <b>macros</b> como las de los clásicos, con órdenes en inglés y alias en español: lanzar, secuencias, usar, equipar, objetivo, <b>foco</b>, asistir, mascota, actitudes y más, con condiciones como «sobre el foco», «si es enemigo», «si no está muerto», «con Mayús» o por forma y actitud. Se crean en una ventana (tecla X) con el texto libre o con un <b>editor por bloques</b> pensado para el móvil, hay macros base por clase, macros de personaje y de cuenta, y se pueden compartir con un código. Se arrastran a la barra como cualquier hechizo.</p><div class="gal"><figure><img src="img/macro_pc.jpg" alt="Ventana de macros en PC con una macro de provocar al foco." loading="lazy"><figcaption>Ventana de macros en PC con una macro de provocar al foco.</figcaption></figure><figure><img src="img/macro_movil.jpg" alt="El editor por bloques en el móvil." loading="lazy"><figcaption>El editor por bloques en el móvil.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Sintaxis con alias en español, foco y condiciones.</li><li>Editor por texto y por bloques; macros de personaje y de cuenta; código para compartir.</li><li>Macros base por clase.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Pruebas automáticas del intérprete y de los códigos.</li><li>Ventana en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probar macros guardadas con dos clientes reales.</li><li>Copiar y pegar el código de interfaz.</li></ul></div></div></section>
+<section id="s4"><div class="plate"><span class="rivet"></span><h2>Actitudes del Guerrero</h2><span class="num">sistema nuevo</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>El Guerrero gana tres <b>actitudes</b> con identidad propia: <b>Matarife</b>, <b>Cadalso</b> y <b>Muralla</b>. Se aprenden con una cadena de misiones de la instructora Brunilda a los niveles 4, 7 y 11, tienen su propia barra de actitudes junto a las demás y sus gestos de combate.</p><div class="gal"><figure><img src="img/actitudes.jpg" alt="Barra de actitudes del Guerrero sobre la barra principal." loading="lazy"><figcaption>Barra de actitudes del Guerrero sobre la barra principal.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Tres actitudes con barra propia y gestos.</li><li>Misiones de Brunilda (niveles 4, 7 y 11).</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Barra visible en PC y reglas con pruebas automáticas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Balance de cada actitud con partidas reales.</li></ul></div></div></section>
+<section id="s5"><div class="plate"><span class="rivet"></span><h2>Entrar con correo y código</h2><span class="num">cuenta</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>El inicio de sesión estrena la entrada con <b>correo y código de 6 cifras</b>, sin contraseñas: escribes tu correo, te mandamos un código y entras; el dispositivo recuerda la sesión para no repetirlo cada vez. Las cuentas antiguas de usuario y contraseña siguen funcionando y pueden enlazar su correo una vez. El correo no se guarda en claro en el servidor.</p><div class="gal"><figure><img src="img/login_inicio.jpg" alt="Pantalla de bienvenida con la entrada por correo." loading="lazy"><figcaption>Pantalla de bienvenida con la entrada por correo.</figcaption></figure><figure><img src="img/login_correo.jpg" alt="Paso del correo, con el teclado propio." loading="lazy"><figcaption>Paso del correo, con el teclado propio.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Entrada por correo con código de 6 cifras y sesión recordada.</li><li>Enlace de cuentas antiguas.</li><li>Entrada con usuario y contraseña conservada.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Pantallas en PC; pruebas automáticas de reglas y códigos.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Envío real de correos y prueba con clientes reales.</li><li>Entrada con Google (preparada, aún oculta).</li></ul></div></div></section>
+<section id="s6"><div class="plate"><span class="rivet"></span><h2>Teclado propio en pantalla (móvil)</h2><span class="num">interfaz</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>En el móvil el juego trae su <b>propio teclado</b>, partido en dos mitades a los lados para dejar el chat y la pantalla a la vista, con letras, símbolos, tildes y un teclado numérico para cantidades. Se puede volver al teclado del teléfono desde el propio teclado u Opciones.</p><div class="gal"><figure><img src="img/tec_chat.jpg" alt="Teclado de letras partido en dos mitades." loading="lazy"><figcaption>Teclado de letras partido en dos mitades.</figcaption></figure><figure><img src="img/tec_sim.jpg" alt="Símbolos." loading="lazy"><figcaption>Símbolos.</figcaption></figure><figure><img src="img/tec_num.jpg" alt="Teclado numérico." loading="lazy"><figcaption>Teclado numérico.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Teclado propio con letras, símbolos, tildes y numérico.</li><li>Opción «Propio / Del teléfono».</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas de los tres teclados en móvil.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probar en el teléfono con el tacto real.</li></ul></div></div></section>
+<section id="s7"><div class="plate"><span class="rivet"></span><h2>Instructores, talentos fijos, guardias y rastreo</h2><span class="num">mundo</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Cada clase tiene ahora su <b>instructor</b>, que permite reiniciar los talentos pagando. Los talentos quedan fijos una vez confirmados, con un aviso al llegar al nivel 5. Las <b>guardias</b> de las ciudades indican destinos y los marcan en el minimapa, que además estrena un menú de <b>rastreo</b> (instructores, maestros de oficio, reparaciones, vendedores, rutas de vuelo, establo, mercado, intendente de arena y ángel sanador). Y el minimapa ya no pinta los «!» de misiones grises ni verdes: solo las amarillas o mejores.</p><div class="gal"><figure><img src="img/rastreo.jpg" alt="Menú de rastreo del minimapa en el móvil." loading="lazy"><figcaption>Menú de rastreo del minimapa en el móvil.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Instructores de clase y reinicio de talentos de pago.</li><li>Talentos fijos con aviso a nivel 5.</li><li>Guardias con indicaciones y rastreo en el minimapa.</li><li>Minimapa sin misiones grises ni verdes.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Menú de rastreo visible en el móvil; pruebas automáticas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probar con dos clientes reales.</li><li>Revisar los puestos de instructores y guardias con el validador.</li></ul></div></div></section>
+<section id="s8"><div class="plate"><span class="rivet"></span><h2>Castillo en lo alto y su calzada</h2><span class="num">mundo</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>El castillo se traslada entero 50 m al este y 7 m hacia arriba, dentro de una muesca abierta en la montaña del borde, sobre una meseta. Se sube por una <b>calzada empedrada en S</b> con farolas, vigilada por seis saqueadores de nivel 21-22 y un cabecilla de élite ante el portón. Dentro hay diez cofres nuevos. Donde estaba queda la <b>Pradera del viejo castillo</b>. Las misiones del castillo no cambian.</p><div class="gal"><figure><img src="img/castillo_aerea.jpg" alt="Vista aérea del castillo nuevo sobre su meseta." loading="lazy"><figcaption>Vista aérea del castillo nuevo sobre su meseta.</figcaption></figure><figure><img src="img/castillo_rellano.jpg" alt="Calzada empedrada junto a un rellano." loading="lazy"><figcaption>Calzada empedrada junto a un rellano.</figcaption></figure><figure><img src="img/castillo_pradera.jpg" alt="La pradera donde estaba el castillo viejo." loading="lazy"><figcaption>La pradera donde estaba el castillo viejo.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Castillo trasladado a una meseta con calzada en S.</li><li>Saqueadores, cabecilla élite y 10 cofres nuevos.</li><li>Pradera del viejo castillo.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas desde el pueblo, la calzada, el patio y desde el aire.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Recorrerlo con un grupo.</li></ul></div></div></section>
+<section id="s9"><div class="plate"><span class="rivet"></span><h2>Gráficos: calidad automática, sombras, viento y niebla</h2><span class="num">gráficos</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Al arrancar el juego mide la memoria, la tarjeta gráfica y los núcleos del equipo y elige <b>Bajo, Medio o Alto</b> por sí solo (solo si nunca elegiste calidad a mano). En Bajo, una niebla de lejanía funde el decorado recortado con el horizonte. Además: sombras calculadas punto por punto, <b>sombras de nubes</b> suaves en PC con calidad Alta, fundido entre niveles de detalle en los árboles y la sombra de sus hojas se mueve con el viento, y en PC se usa la sincronía vertical cuando el límite de FPS encaja con la pantalla.</p><div class="gal"><figure><img src="img/niebla_alta.jpg" alt="Calidad Alta: horizonte nítido." loading="lazy"><figcaption>Calidad Alta: horizonte nítido.</figcaption></figure><figure><img src="img/niebla_baja.jpg" alt="Calidad Baja: la niebla de lejanía cubre el decorado recortado." loading="lazy"><figcaption>Calidad Baja: la niebla de lejanía cubre el decorado recortado.</figcaption></figure><figure><img src="img/sombras.jpg" alt="Árboles y sombras en el bosque." loading="lazy"><figcaption>Árboles y sombras en el bosque.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Calidad automática según el equipo.</li><li>Niebla de lejanía en Bajo; sombras por punto; sombras de nubes en Alta.</li><li>Detalle de árboles con fundido y sombra al viento; sincronía vertical.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Comparativas Alta contra Baja en el mismo punto.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Medir en dispositivos reales.</li><li>Los árboles de Synty aún cambian de detalle de golpe.</li></ul></div></div></section>
+<section id="s10"><div class="plate"><span class="rivet"></span><h2>Carcaj con flechas mágicas</h2><span class="num">clases</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Todo Cazador nace con un <b>Carcaj de viaje</b> gratis y ya no puede quedarse sin carcaj, solo cambiarlo por otro. El carcaj genera flechas mágicas que nunca se acaban y suman daño a cada disparo con arco: 2,5 / 4,5 / 7,5 / 9,5 de daño por segundo según la calidad (verde, azul, morado, naranja). Los carcajes de Peletería también. Con el carcaj roto, el arco dispara solo con su daño.</p><div class="gal"><figure><img src="img/carcaj.jpg" alt="Cazador disparando con su carcaj." loading="lazy"><figcaption>Cazador disparando con su carcaj.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Carcaj de viaje de serie; flechas infinitas con daño propio.</li><li>Los cazadores antiguos lo reciben al entrar.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Disparo verificado con el carcaj naranja; pruebas automáticas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Equilibrar con partidas de Cazador.</li></ul></div></div></section>
+<section id="s11"><div class="plate"><span class="rivet"></span><h2>Ventana JcJ, botones del minimapa, sonidos de logros y vecinos</h2><span class="num">pulido</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>La <b>ventana JcJ</b> es más compacta, con secciones «Arena 1c1» y «Campo de batalla 5c5», botones Puntuada y Práctica en una fila, el estado y «Salir de la cola» en una franja y «Cerrar» centrado abajo. Los botones del minimapa son redondos, con aro de acero, signos dorados y un halo que respira. Los cuatro <b>sonidos de logros</b> se rehicieron: graves de metal y coro, campana lejana y brasas, sin monedas ni campanillas. Y los vecinos del Campamento de los Leñadores vuelven a llevar su ropa.</p><div class="gal"><figure><img src="img/jcj.jpg" alt="La ventana JcJ rehecha." loading="lazy"><figcaption>La ventana JcJ rehecha.</figcaption></figure></div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Ventana JcJ compacta.</li><li>Botones del minimapa redondos con halo.</li><li>Sonidos de logros nuevos y vecinos con su ropa.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Ventana revisada en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Oír los sonidos nuevos en partida.</li></ul></div></div></section>
+
+
+</div>
+<div class="fh-foot"><div class="fh-in">
+  <b>FORJAZ</b>
+  <p>Juego en desarrollo. Las capturas y textos son del propio proyecto.<br><a href="/avances/">← Todos los avances</a> · <a href="/">Inicio</a></p>
+</div></div>
+<script src="/assets/js/site.js" defer></script>
+</body></html>
