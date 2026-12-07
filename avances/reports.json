@@ -259,7 +259,7 @@
     "date": "6 dic 2026 · noche",
     "order": "2026-12-06T23",
     "status": "cerrado",
-    "summary": "Llega el JcJ: la arena 1c1 con cola puntuada y de práctica, y el primer campo de batalla 5c5, las Canteras de Morvel (Shields contra Hammers), con bono de primera victoria del día, pantalla de carga y música propias, marcador discreto y salas de salida cerradas.",
+    "summary": "Arena 1c1 y campo de batalla 5c5 Canteras de Morvel con colas, rejas de salida, primera victoria del día, pantallas de carga y música propias de cada mapa, canciones de espera antes de salir a pelear, marcador discreto y mini barra de objetos.",
     "cover": "img/arena_fight_pc.jpg",
     "chips": []
   }

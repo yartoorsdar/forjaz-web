@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>JcJ: arena 1c1 y campo de batalla 5c5 · Forjaz</title>
-<meta name="description" content="Llega el JcJ: la arena 1c1 con cola puntuada y de práctica, y el primer campo de batalla 5c5, las Canteras de Morvel (Shields contra Hammers), con bono de primera victoria del día, pantalla de carga y música propias, marcador discreto y salas de salida cerradas.">
+<meta name="description" content="Arena 1c1 y campo de batalla 5c5 Canteras de Morvel con colas, rejas de salida, primera victoria del día, pantallas de carga y música propias de cada mapa, canciones de espera antes de salir a pelear, marcador discreto y mini barra de objetos.">
 <meta name="theme-color" content="#110e0b">
 <link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
@@ -100,7 +100,8 @@ img{max-width:100%}
 <li><a href="#t7">Primera victoria del día</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t8">Revisión de las rejas y los bordes</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t9">Pantalla de carga y música de cada mapa</a> <span class="tag t-ok">hecho</span></li>
-<li><a href="#t11">Marcador discreto, salas cerradas y mascotas que vuelven</a> <span class="tag t-ok">hecho</span></li></ol></nav>
+<li><a href="#t11">Marcador discreto, salas cerradas y mascotas que vuelven</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t12">Mini barra de objetos y música antes de salir a pelear</a> <span class="tag t-ok">hecho</span></li></ol></nav>
 
 <section id="t1"><div class="plate"><span class="rivet"></span><h2>Concepto: 3 arenas y 3 campos de batalla 5c5</h2><span class="num">diseño</span></div>
 <p>Primero el papel y después el código. Se diseñaron tres arenas y tres campos de batalla pequeños de 5 contra 5, cada uno con su propia idea de juego, sus líneas de visión y su mecánica de terreno. Con el diseño delante se tomaron las decisiones clave:</p>
@@ -196,6 +197,20 @@ img{max-width:100%}
 <p>Y las mascotas: si tenías tu mascota o tu demonio fuera cuando caíste, vuelve a tu lado viva al revivir, aunque hubiera muerto antes que tú. Solo la que retiraste a mano se queda guardada.</p>
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Marcador minimalista y plegable.</li><li>Misiones ocultas en arena y campo.</li><li>Salas de salida cerradas.</li><li>Mascotas y demonios vuelven vivos.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Marcador desplegado, plegado y en móvil dentro de un campo real.</li><li>Fotos desde las cuatro salas.</li><li>Demonio muerto antes que el Brujo: vuelve vivo al revivir.</li><li>Pruebas automáticas de la regla.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probarlo con mascota de Cazador en una partida real.</li></ul></div></div>
 </section>
+
+<section id="t12"><div class="plate"><span class="rivet"></span><h2>Mini barra de objetos y música antes de salir a pelear</h2><span class="num">pulido</span></div>
+<p>En PC la barra de objetos (F1 a F5) se quedaba flotando sola a media pantalla. Ahora es una mini barra más pequeña, centrada justo encima de la barra de hechizos, y encima de ella, también en el centro, va la barra de formas del Druida. En el móvil sigue en su columna junto al tambor de hechizos.</p>
+<div class="gal">
+<figure><img src="img/barra_mini_pc.jpg" alt="Barra de hechizos en PC con la mini barra de objetos F1 y F2 centrada encima." loading="lazy"><figcaption>PC: la mini barra encima de la principal.</figcaption></figure>
+<figure><img src="img/barra_mini_movil.jpg" alt="Interfaz del móvil con la columna de objetos junto al tambor de hechizos." loading="lazy"><figcaption>Móvil: la columna de siempre.</figcaption></figure>
+</div>
+<p>La música también acompaña ahora la entrada a una arena o un campo de batalla: la pantalla de carga suena igual que al entrar al mundo desde el menú, con el mismo golpe y su eco, y se apaga con suavidad. Tras la reja suena una canción nueva de espera, una para la arena y otra para el campo, orquestal y tensa, y al abrirse las puertas da paso a la música de batalla del mapa.</p>
+<div class="gal">
+<figure><img src="img/carga_foso_pc.jpg" alt="Pantalla de carga del Foso de las Raíces." loading="lazy"><figcaption>Al cargar suena la música del menú con su eco.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Mini barra de objetos centrada en PC; formas del Druida encima.</li><li>Música de carga del menú en arenas y campos.</li><li>Dos canciones nuevas de pre-salida (arena y campo).</li><li>Fundidos suaves entre carga, espera y batalla.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil.</li><li>Partida de arena real: carga → espera → batalla, con el cambio de canción al abrirse las rejas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Ver la barra de formas con un Druida que ya tenga sus formas.</li><li>Escuchar la canción de espera del campo dentro de una partida real.</li></ul></div></div>
+</section>
+
 
 </div>
 
