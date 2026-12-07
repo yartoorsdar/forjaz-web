@@ -81,6 +81,13 @@
 .fh-dls h3{font-family:var(--display);font-size:1.5rem;color:#fff4dc;margin:0 0 .6em;letter-spacing:.01em;text-transform:none}
 .fh-dls ol{padding-left:1.2em;margin:.4em 0 0;color:#ddd3c2}
 .fh-dls li{margin:.3em 0}
+.fh-gplay{display:inline-flex;align-items:center;gap:12px;padding:9px 22px 9px 16px;background:#000;border:1px solid #a6a6a6;border-radius:10px;color:#fff;text-decoration:none;transition:filter .15s,transform .15s}
+.fh-gplay:hover{filter:brightness(1.25);color:#fff}
+.fh-gplay:active{transform:translateY(1px)}
+.fh-gplay span{display:flex;flex-direction:column;line-height:1.05;font-family:Arial,Helvetica,sans-serif;font-size:1.55rem;font-weight:600;letter-spacing:.01em}
+.fh-gplay small{font-size:.72rem;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
+.fh-apk{margin:.9em 0 0;font-size:.92rem;color:#bfb4a2}
+.fh-apk a{color:#e7c27a}
 .fh-dl-meta{font-weight:600;color:#f3d48a;margin:.8em 0 0}
 .fh-nota{color:#cfc4b2;margin:2em 0 0}
 .fh-home #avances,.fh-home #musica{background:#110e0b;padding:56px 0 20px}
