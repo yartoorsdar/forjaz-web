@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>JcJ: arena 1c1 y campo de batalla 5c5 · Forjaz</title>
-<meta name="description" content="Arena 1c1 y campo de batalla 5c5 Canteras de Morvel con colas, rejas de salida, primera victoria del día, pantallas de carga y música propias de cada mapa, canciones de espera antes de salir a pelear, marcador discreto y mini barra de objetos.">
+<meta name="description" content="Arena 1c1 y campo de batalla 5c5 con colas, rejas de salida, pantallas de carga y música propias, y barras nuevas en PC: teclado numérico, mini barra con los objetos usables y formas del Druida con Shift.">
 <meta name="theme-color" content="#110e0b">
 <link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
@@ -101,7 +101,8 @@ img{max-width:100%}
 <li><a href="#t8">Revisión de las rejas y los bordes</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t9">Pantalla de carga y música de cada mapa</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t11">Marcador discreto, salas cerradas y mascotas que vuelven</a> <span class="tag t-ok">hecho</span></li>
-<li><a href="#t12">Mini barra de objetos y música antes de salir a pelear</a> <span class="tag t-ok">hecho</span></li></ol></nav>
+<li><a href="#t12">Mini barra de objetos y música antes de salir a pelear</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t13">Barras nuevas en PC y formas con Shift</a> <span class="tag t-ok">hecho</span></li></ol></nav>
 
 <section id="t1"><div class="plate"><span class="rivet"></span><h2>Concepto: 3 arenas y 3 campos de batalla 5c5</h2><span class="num">diseño</span></div>
 <p>Primero el papel y después el código. Se diseñaron tres arenas y tres campos de batalla pequeños de 5 contra 5, cada uno con su propia idea de juego, sus líneas de visión y su mecánica de terreno. Con el diseño delante se tomaron las decisiones clave:</p>
@@ -211,6 +212,19 @@ img{max-width:100%}
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Mini barra de objetos centrada en PC; formas del Druida encima.</li><li>Música de carga del menú en arenas y campos.</li><li>Dos canciones nuevas de pre-salida (arena y campo).</li><li>Fundidos suaves entre carga, espera y batalla.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil.</li><li>Partida de arena real: carga → espera → batalla, con el cambio de canción al abrirse las rejas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Ver la barra de formas con un Druida que ya tenga sus formas.</li><li>Escuchar la canción de espera del campo dentro de una partida real.</li></ul></div></div>
 </section>
 
+
+<section id="t13"><div class="plate"><span class="rivet"></span><h2>Barras nuevas en PC y formas con Shift</h2><span class="num">interfaz</span></div>
+<p>La barra de hechizos de PC pasa a tener 12 casillas y se juega con el teclado numérico: del 1 al 9, el 0, el punto y el guion. Encima queda una mini barra de 9 casillas, siempre visible, que se usa con la fila de números de arriba del teclado. Los abalorios, artefactos y piedras usables del equipo ya no tienen barra aparte: se colocan solos en la mini barra (en el móvil, en el anillo del joystick). La barra de formas del Druida va encima con el rótulo «Shift +»: Shift 1 a 5 cambian de forma y Shift 6 vuelve a la forma natural. Los puntos de combo y la energía vil suben un poco para no taparla.</p>
+<div class="gal">
+<figure><img src="img/barras_pc_teclado.jpg" alt="Barra de 12 casillas con el teclado numérico, mini barra con dos abalorios y la barra de formas del Druida con el rótulo Shift." loading="lazy"><figcaption>PC: teclado numérico abajo, números arriba y formas con Shift.</figcaption></figure>
+<figure><img src="img/barras_movil_anillo.jpg" alt="Interfaz del móvil con las formas en arco junto al joystick y los objetos usables por encima." loading="lazy"><figcaption>Móvil: los objetos usables van al anillo del joystick, sin pisar las formas.</figcaption></figure>
+</div>
+<p>Además, las salas de salida del campo de batalla ya cierran del todo (sus muros laterales dejaban un hueco a cada lado) y la música de espera enlaza con la de carga y la de batalla con un fundido cruzado, sin silencios.</p>
+<div class="gal">
+<figure><img src="img/muro_cerrado_campo.jpg" alt="Ocho vistas desde el centro de la sala de salida del campo, todas cerradas." loading="lazy"><figcaption>La sala de salida vista en ocho direcciones: cerrada.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Barra de 12 casillas con el teclado numérico.</li><li>Mini barra 1-9 siempre visible con los objetos usables.</li><li>Fuera la barra de objetos y las teclas F1-F5.</li><li>Formas del Druida con Shift 1-6 y rótulo «Shift +».</li><li>Puntos de combo y energía vil por encima de las formas.</li><li>Salas de salida cerradas y música sin silencios.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil con un Druida de nivel 25.</li><li>Shift+2 pasa a Gato y Shift+6 vuelve a la forma natural.</li><li>Los objetos cambian de sitio al pasar de PC a móvil y vuelven.</li><li>Rayos y fotos en las cuatro salas de salida.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probarlo en un teléfono real.</li></ul></div></div>
+</section>
 
 </div>
 
