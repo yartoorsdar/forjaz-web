@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>JcJ: arena 1c1 y campos de batalla · Forjaz</title>
+<meta name="description" content="Llega el JcJ: concepto de 3 arenas y 3 campos 5c5, el Foso de las Raíces y las Canteras de Morvel con rejas y «Listo», y la arena 1c1 jugable con cola puntuada y de práctica.">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+
+/* Diseño: libro de forja oscuro. Una columna de lectura, cabeceras de sección como placas de hierro con remache, estado por color de brasa. */
+:root{
+  color-scheme: dark;
+  --bg:#110f0d; --panel:#1b1814; --panel-2:#231f1a; --line:#3a3128; --fg:#e9e1d4; --muted:#a99c89;
+  --gold:#d6a64f; --ember:#e0662c; --ok:#6fbf73; --verif:#6aa7d8; --pend:#e3b341;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;margin:0;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 48px;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto}
+a{color:var(--gold)}
+header.hero{margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.2rem);padding-bottom:1.6rem;
+  background:radial-gradient(120% 80% at 50% 0%, #3a1f10 0%, var(--bg) 70%);margin-left:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)))}
+header.hero .wrap{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+h1{font-family:var(--display);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;margin:.3rem 0 .6rem;color:var(--gold);text-wrap:balance}
+h2{font-family:var(--display);font-size:1.35rem;line-height:1.25;margin:0;color:var(--gold);text-wrap:balance}
+h3{font-family:var(--display);font-size:1.05rem;color:var(--fg);margin:1.4rem 0 .4rem;letter-spacing:.02em}
+p{margin:.5rem 0}
+.lead{color:var(--muted);max-width:65ch}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:1.2rem}
+.summary div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem}
+.summary b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--fg)}
+.summary span{font-size:.85rem;color:var(--muted)}
+nav.toc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:1.4rem 0}
+nav.toc h2{font-size:1rem;margin-bottom:.5rem}
+nav.toc ol{margin:0;padding-left:1.4rem;columns:2 260px;column-gap:1.6rem}
+nav.toc li{break-inside:avoid;margin:.15rem 0}
+nav.toc a{text-decoration:none;color:var(--fg)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--gold);text-decoration:underline}
+.tag{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px;border-radius:3px;margin-left:.35rem;vertical-align:2px;border:1px solid currentColor}
+.t-ok{color:var(--ok)} .t-ver{color:var(--verif)} .t-pend{color:var(--pend)}
+section{margin-top:2.6rem;scroll-margin-top:12px}
+.plate{display:flex;align-items:center;gap:.7rem;padding:.65rem .9rem;background:linear-gradient(180deg,#2a241d,#1d1915);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px}
+.plate .rivet{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2d18c,#7a5a24);flex:none}
+.plate .num{font-family:var(--mono);color:var(--muted);font-size:.8rem;margin-left:auto}
+.estado{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:1rem 0}
+.estado>div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:.6rem .85rem;min-width:0}
+.estado h4{margin:0 0 .3rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.estado ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.estado li{margin:.2rem 0}
+.c-ok{--c:var(--ok)} .c-ver{--c:var(--verif)} .c-pend{--c:var(--pend)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin:.8rem 0}
+figure{margin:0 0 10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+.gal figure{margin:0}
+figure img{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.84rem;color:var(--muted);padding:.45rem .6rem;line-height:1.4}
+.tbl{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel-2);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.banner{background:#2a1a0f;border:1px solid var(--ember);border-radius:6px;padding:.7rem .9rem;margin:.4rem 0 .8rem;max-width:70ch}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+</style>
+<style>
+.fh-nav{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.fh-nav .fh-in,.fh-foot .fh-in{max-width:1120px;margin:0 auto;padding:0 18px}
+.fh-nav .fh-in{display:flex;align-items:center;gap:14px;height:100%}
+.fh-foot{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:3rem}
+body{background-image:none}
+[hidden]:not([hidden=until-found i]){display:none!important}
+img{max-width:100%}
+</style>
+</head><body>
+<div class="fh-nav"><div class="fh-in">
+  <a class="fh-brand" href="/"><img src="/assets/img/icon-192.png?v=2" alt="" width="38" height="38"><span>Forjaz</span></a>
+  <button class="fh-burger" aria-expanded="false" aria-controls="menu">MENÚ</button>
+  <nav class="fh-links" id="menu" aria-label="Principal">
+    <a href="/#juego">El juego</a><a href="/clases/">Clases</a><a href="/#mundo">Mundo</a><a href="/#arena">Arena</a><a href="/#oficios">Oficios y comercio</a><a href="/#descargar">Descargar</a><a href="/probar/">Probar en Play</a><a href="/#galeria">Galería</a><a href="/multimedia/">Multimedia</a><a href="/avances/" aria-current="page">Avances</a><a href="/changelog/">Changelog</a>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap"><div class="eyebrow">Forjaz · informe de la sesión · 6-dic-2026, noche (2.ª parte)</div><h1>Llega el JcJ: arena 1c1 y campos de batalla</h1>
+<div class="banner">Informe anterior: <a href="https://forjaz.app/avances/noche-06/">Noche del 6 · Logros</a>.</div>
+<p class="lead">Empieza el juego jugador contra jugador «de verdad»: un concepto completo de arenas y campos de batalla 5 contra 5, los dos primeros mapas construidos con rejas de salida al estilo clásico, y la arena 1 contra 1 ya jugable con cola puntuada, cola de práctica e índice de clasificación.</p>
+<div class="summary"><div><b>3 + 3</b><span>arenas y campos 5c5 diseñados</span></div><div><b>2</b><span>mapas construidos</span></div><div><b>30 s</b><span>tras la reja, o «Listo» de los dos</span></div><div><b>2253</b><span>pruebas en verde</span></div></div></div></header>
+<div class="wrap"><nav class="toc" aria-label="Índice"><h2>Índice</h2><ol>
+<li><a href="#t1">Concepto: 3 arenas y 3 campos 5c5</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t2">Foso de las Raíces y Canteras de Morvel</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t3">Rejas de salida con «Listo»</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t4">Arena 1c1 jugable</a> <span class="tag t-ver">por probar a dos</span></li>
+</ol></nav>
+
+<section id="t1"><div class="plate"><span class="rivet"></span><h2>Concepto: 3 arenas y 3 campos de batalla 5c5</h2><span class="num">diseño</span></div>
+<p>Primero el papel y después el código. Se diseñaron tres arenas y tres campos de batalla pequeños de 5 contra 5, cada uno con su propia idea de juego, sus líneas de visión y su mecánica de terreno. Con el diseño delante se tomaron las decisiones clave:</p>
+<ul>
+<li><b>Arenas solo 1 contra 1 y solo a nivel 25</b>, con una cola puntuada y otra de práctica.</li>
+<li><b>Campos de batalla siempre Shields contra Hammers.</b> Nadie se pasa al otro bando: si falta gente de una facción, la cola espera.</li>
+<li>Se empieza por el <b>Foso de las Raíces</b> (arena) y las <b>Canteras de Morvel</b> (campo 5c5).</li>
+</ul>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Concepto de 3 arenas y 3 campos 5c5.</li><li>Decisiones de colas, facciones y nivel.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Diseño revisado y elegidos los dos primeros mapas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Las otras dos arenas y los otros dos campos.</li><li>Decidir si los huecos de un campo se rellenan con IA.</li></ul></div></div>
+</section>
+
+<section id="t2"><div class="plate"><span class="rivet"></span><h2>Foso de las Raíces y Canteras de Morvel</h2><span class="num">mapas</span></div>
+<p>El <b>Foso de las Raíces</b> es una hondonada del bosque encantado rodeada de raíces gigantes, con columnas y setas luminosas para romper la línea de visión: tiene su propia niebla, su luz y su sol, que solo se notan al estar dentro. Las <b>Canteras de Morvel</b> son el primer campo 5c5: una cantera abierta con bases enfrentadas y los puntos de interés repartidos de forma simétrica, más esparcidos y homogéneos tras la primera revisión.</p>
+<div class="gal">
+<figure><img src="img/mapa_foso.jpg" alt="Vistas del Foso de las Raíces: hondonada con raíces gigantes, columnas y setas luminosas." loading="lazy"><figcaption>Foso de las Raíces, la arena 1c1.</figcaption></figure>
+<figure><img src="img/mapa_canteras.jpg" alt="Vistas de las Canteras de Morvel: cantera abierta con dos bases y puntos repartidos en simetría." loading="lazy"><figcaption>Canteras de Morvel, el campo de batalla 5c5.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Los dos mapas construidos en el mundo.</li><li>Ambiente propio del Foso (niebla, luz y sol locales).</li><li>Canteras repartidas en simetría.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Vistas previas de los dos mapas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>La partida de las Canteras (objetivos y marcador).</li><li>Una mecánica de raíces que cambie el terreno del Foso.</li></ul></div></div>
+</section>
+
+<section id="t3"><div class="plate"><span class="rivet"></span><h2>Rejas de salida con «Listo»</h2><span class="num">reglas</span></div>
+<p>Como en los clásicos del género, cada jugador empieza tras una reja. Hay <b>30 segundos</b> para prepararse; si los dos pulsan <b>«Listo»</b>, las rejas se abren 3 segundos después. El contador grande y el botón están arriba en el centro, y se puede ver si el rival ya está listo. Mientras las rejas están cerradas nadie puede hacerse daño.</p>
+<div class="gal">
+<figure><img src="img/arena_prep_pc.jpg" alt="Preparación en PC: contador de las rejas y botón Listo." loading="lazy"><figcaption>Preparación en PC: «Las rejas se abren en…» con el botón «Listo».</figcaption></figure>
+<figure><img src="img/arena_prep_movil.jpg" alt="La misma preparación en el móvil." loading="lazy"><figcaption>La misma preparación en el móvil.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Rejas con 30 s y «Listo» de los dos (se abren 3 s después).</li><li>Tiempos ajustables desde el servidor.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Pruebas automáticas de las reglas.</li><li>Capturas en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Verlo con dos jugadores reales pulsando «Listo».</li></ul></div></div>
+</section>
+
+<section id="t4"><div class="plate"><span class="rivet"></span><h2>Arena 1c1 jugable</h2><span class="num">sistema nuevo</span></div>
+<p>La ventana <b>JcJ</b> (tecla <b>G</b> o su botón del menú) enseña tu índice de arena y dos colas: <b>puntuada</b>, que mueve tu índice y da puntos de arena, y <b>de práctica</b>, que no cuenta. Al encontrarse rival sale el aviso «¡Tu partida está lista!» con 30 s para entrar; quien acepta y se queda sin rival vuelve el primero a la cola.</p>
+<div class="gal">
+<figure><img src="img/arena_ventana_pc.jpg" alt="Ventana JcJ en PC con el índice, las dos colas y el estado de la espera." loading="lazy"><figcaption>Ventana JcJ en PC, ya en la cola puntuada (arriba, la placa «En cola»).</figcaption></figure>
+<figure><img src="img/arena_prompt_movil.jpg" alt="Aviso de partida lista en el móvil, con Entrar y Salir de la cola." loading="lazy"><figcaption>Aviso «¡Tu partida está lista!» en el móvil.</figcaption></figure>
+</div>
+<p>Dentro, el combate es a muerte durante un máximo de 5 minutos; si se acaba el tiempo gana quien conserve más vida. Se puede <b>abandonar</b> (cuenta como derrota). El índice sigue un sistema tipo Elo que se mueve más en las 10 primeras partidas. Nadie pierde durabilidad, y al acabar cada jugador <b>vuelve al sitio exacto donde estaba</b>.</p>
+<figure><img src="img/arena_fight_pc.jpg" alt="Combate en el Foso con las rejas abiertas, el tiempo restante y el botón Abandonar." loading="lazy"><figcaption>Rejas abiertas: tiempo restante y «Abandonar».</figcaption></figure>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Colas puntuada y de práctica (solo nivel 25).</li><li>Emparejamiento por índice, con margen que se abre al esperar.</li><li>Aviso de partida, rejas, combate de 5 min y resultado.</li><li>Índice, partidas y victorias guardados con el personaje.</li><li>Vuelta al sitio de antes; todas las piezas se mueven y escalan en PC y móvil.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>2253 pruebas automáticas en verde (11 nuevas de arena).</li><li>En partida: rechazo a nivel 1, entrada en la cola a nivel 25, ventana, preparación y combate.</li><li>Capturas en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente de probar</h4><ul><li>Una partida completa entre dos jugadores reales.</li><li>Primera victoria del día, clasificación pública y temporadas.</li><li>Icono propio del botón JcJ.</li></ul></div></div>
+</section>
+
+</div>
+
+<div class="fh-foot"><div class="fh-in">
+  <b>FORJAZ</b>
+  <p>Juego en desarrollo. Las capturas y textos son del propio proyecto.<br><a href="/avances/">← Todos los avances</a> · <a href="/">Inicio</a></p>
+</div></div>
+<script src="/assets/js/site.js" defer></script>
+</body></html>

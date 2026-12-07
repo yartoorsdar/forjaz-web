@@ -251,5 +251,16 @@
     "summary": "Llegan los logros: 57 metas en 9 categorías, títulos, hazañas «Primeros del mundo» anunciadas a todo el servidor y ventana para PC y móvil.",
     "cover": "img/pc_hazana.jpg",
     "chips": []
+  },
+  {
+    "slug": "jcj-noche-06",
+    "short": "JcJ, noche del 6",
+    "title": "JcJ: arena 1c1 y campos de batalla",
+    "date": "6 dic 2026 · noche",
+    "order": "2026-12-06T23",
+    "status": "cerrado",
+    "summary": "Llega el JcJ: concepto de 3 arenas y 3 campos 5c5, el Foso de las Raíces y las Canteras de Morvel con rejas y «Listo», y la arena 1c1 jugable con cola puntuada y de práctica.",
+    "cover": "img/arena_fight_pc.jpg",
+    "chips": []
   }
 ]
