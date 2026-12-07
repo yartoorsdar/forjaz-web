@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>JcJ: arena 1c1 y campo de batalla 5c5 · Forjaz</title>
-<meta name="description" content="Arena 1c1 y campo de batalla 5c5 con colas, rejas de salida, pantallas de carga y música propias, barras nuevas en PC, venenos del Pícaro como auras y un brillo de hechizos coherente en las seis clases.">
+<meta name="description" content="Arena 1c1 y campo de batalla 5c5 rehechos: un solo centro que se toma por mayoría, potenciadores, cementerios elevados y ayudas al bando con menos; además barras nuevas en PC, venenos del Pícaro como auras y un brillo de hechizos coherente en las seis clases.">
 <meta name="theme-color" content="#110e0b">
 <link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css">
@@ -104,6 +104,7 @@ img{max-width:100%}
 <li><a href="#t12">Mini barra de objetos y música antes de salir a pelear</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t13">Barras nuevas en PC y formas con Shift</a> <span class="tag t-ok">hecho</span></li>
 <li><a href="#t14">Venenos a la vista y brillo de hechizos en las 6 clases</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#t15">Campo de batalla y arena rehechos</a> <span class="tag t-ok">hecho</span></li>
 </ol></nav>
 
 <section id="t1"><div class="plate"><span class="rivet"></span><h2>Concepto: 3 arenas y 3 campos de batalla 5c5</h2><span class="num">diseño</span></div>
@@ -241,6 +242,21 @@ img{max-width:100%}
 <div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Venenos como iconos de aura con barrido, minutos y ficha.</li><li>Ficha de móvil ordenada.</li><li>Aplicar veneno: 1,5 s, validado por el servidor, con el gesto de invocar montura.</li><li>Una sola regla de brillo para las 6 clases.</li><li>Brillo también en la mini barra.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Prueba en el juego con las seis clases y los tres caminos de cada una: 39 casos de 39 bien (los que deben brillar brillan y los generales no).</li><li>Capturas en PC y móvil de los venenos y su ficha.</li><li>Tests de la regla del brillo en verde.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Los refuerzos del ataque automático no tienen botón en la barra, así que no se ven brillar.</li><li>Probarlo en un teléfono real.</li></ul></div></div>
 </section>
 
+<section id="t15"><div class="plate"><span class="rivet"></span><h2>Campo de batalla y arena rehechos</h2><span class="num">JcJ</span></div>
+<p>Tras jugar el campo de batalla se sentía pequeño, así que las Canteras de Morvel crecen un 50 % de largo y de ancho, y la pelea se concentra en el centro del valle, que ahora está menos hundido. Ya no hay tres puntos: el centro se toma por mayoría, como una cuerda. Con los mismos jugadores dentro de cada bando no se mueve; si un bando tiene más gente dentro, el contador avanza hacia él, y más rápido cuanta más diferencia haya. Al llegar al 100 % el centro es suyo y suma recursos hasta 1000.</p>
+<p>Fuera del centro, lejos de la zona de captura, aparecen tres potenciadores con icono propio: <b>Furia</b> (+30 % de daño), <b>Renovación</b> (cura poco a poco) y <b>Celeridad</b> (+50 % de velocidad). Al morir pasas al momento al cementerio de tu bando, en lo alto junto a tu salida (fuera del alcance de cargas y sin vista desde abajo), y revives a los 10 s con 3 s de inmunidad.</p>
+<div class="gal">
+<figure><img src="img/canteras_nuevas_cenital.jpg" alt="Vista cenital de las Canteras de Morvel ampliadas, con el centro oscuro, las dos salidas y los cementerios elevados a los lados, rodeadas de montañas y árboles." loading="lazy"><figcaption>Las Canteras desde arriba: un solo centro, salidas y cementerios elevados.</figcaption></figure>
+<figure><img src="img/canteras_centro_movil.jpg" alt="Interfaz de móvil peleando en el centro de las Canteras, con el marcador «Centro: Hammers 100 %»." loading="lazy"><figcaption>Móvil: pelea por el centro con su barra de captura.</figcaption></figure>
+</div>
+<p>Para que un bando con menos jugadores no quede vendido, el juego lo detecta y le da el <b>Coraje del desvalido</b>: pega y cura más y recibe menos daño según la diferencia (con 3 contra 5, cada uno vale como 1,7 jugadores), revive antes, cuenta más en la captura y tiene potenciadores extra en su lado que salen más a menudo. Si pierde, cobra más por haber resistido, y con una diferencia muy grande puede rendirse sin castigo.</p>
+<div class="gal">
+<figure><img src="img/canteras_desventaja.jpg" alt="Aviso en pantalla «Desventaja: 2 contra 5 — Coraje del desvalido activo» bajo el marcador." loading="lazy"><figcaption>El aviso de desventaja bajo el marcador.</figcaption></figure>
+<figure><img src="img/foso_nuevo_aereo.jpg" alt="El Foso de las Raíces ampliado, con cuatro troncos, sin raíces en el suelo y rodeado de bosque y montañas." loading="lazy"><figcaption>El Foso de las Raíces, más grande y sin raíces en el suelo.</figcaption></figure>
+</div>
+<p>La arena 1c1 del Foso de las Raíces también crece un 50 %, pierde las raíces del suelo que estorbaban (los troncos se quedan) y gana paredes más altas. Los dos mapas están ahora en valles rodeados de montañas, árboles gigantes y nubes. De paso, el grifo y el dragón de las rutas de vuelo ya no giran la cabeza a tirones, los estandartes de la arena de duelos de la plaza ya no atraviesan el muro y las curas del Druida suenan a viento con un silbido suave.</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Canteras ×1,5 con un solo centro y captura por mayoría.</li><li>Furia, Renovación y Celeridad con iconos y sonidos propios.</li><li>Cementerios elevados, 10 s para revivir y 3 s de inmunidad.</li><li>Coraje del desvalido y el resto de ayudas al bando con menos.</li><li>Foso ×1,5 sin raíces y con paredes más altas.</li><li>Montañas, árboles gigantes y nubes alrededor.</li><li>Grifo y dragón sin tirones de cabeza; estandartes de la arena de duelos; curas del Druida con sonido nuevo.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Partida completa contra la IA en las Canteras y otra en el Foso, en PC y en móvil.</li><li>Entrar, morir, revivir y salir sin caerse del mapa.</li><li>Nadie sale de las salas ni sube a los cementerios desde abajo.</li><li>3 contra 5, 4 contra 5 y vuelta a 5 contra 5, rendición y potenciadores.</li><li>Más de 2 200 tests en verde.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probarlo con personas y ajustar el equilibrio.</li><li>La IA de relleno sale a nivel 20.</li></ul></div></div>
+</section>
 </div>
 
 <div class="fh-foot"><div class="fh-in">
