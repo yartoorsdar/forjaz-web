@@ -59,8 +59,8 @@ def head(title, desc, url, image):
 CLASES = [
     {
         "slug": "guerrero", "nombre": "Guerrero", "pill": "war", "tipo": "Cuerpo a cuerpo",
-        "foto": "/assets/img/juego/clase-guerrero.webp?v=1", "fondo": "/assets/img/juego/fondo-guerrero.webp",
-        "accion": ("/assets/img/juego/accion-guerrero.webp?v=2", "Un guerrero aguanta el fuego de un mago en pleno duelo", 1600, 900),
+        "foto": "/assets/img/juego/clase-guerrero.webp?v=3", "fondo": "/assets/img/juego/fondo-guerrero.webp?v=3",
+        "accion": ("/assets/img/juego/accion-guerrero.webp?v=3", "Un guerrero aguanta el fuego de un mago en pleno duelo", 1600, 900),
         "lema": "Acero, placas y Furia. Se lanza sobre su objetivo, no lo deja escapar y lo castiga golpe a golpe.",
         "stats": [("Recurso", "Furia"), ("Armadura", "placas"), ("Alcance", "cuerpo a cuerpo"), ("Dificultad", "baja")],
         "papel": [
@@ -149,8 +149,8 @@ CLASES = [
     },
     {
         "slug": "mago", "nombre": "Mago", "pill": "mag", "tipo": "A distancia",
-        "foto": "/assets/img/juego/clase-mago.webp?v=1", "fondo": "/assets/img/juego/fondo-mago.webp",
-        "accion": ("/assets/img/juego/accion-mago.webp", "Un mago lanza un hechizo sobre su rival", 1600, 900),
+        "foto": "/assets/img/juego/clase-mago.webp?v=3", "fondo": "/assets/img/juego/fondo-mago.webp?v=3",
+        "accion": ("/assets/img/juego/accion-mago.webp?v=3", "Un mago lanza un hechizo sobre su rival", 1600, 900),
         "lema": "Fuego, hielo y energía arcana. Controla el combate desde lejos y lo decide con un par de hechizos bien colocados.",
         "stats": [("Recurso", "Maná"), ("Armadura", "tela"), ("Alcance", "a distancia"), ("Dificultad", "media")],
         "papel": [
@@ -239,8 +239,8 @@ CLASES = [
     },
     {
         "slug": "cazador", "nombre": "Cazador", "pill": "cza", "tipo": "Arco y mascota",
-        "foto": "/assets/img/juego/clase-cazador.webp?v=1", "fondo": "/assets/img/juego/fondo-cazador.webp",
-        "accion": ("/assets/img/juego/accion-cazador.webp", "Un cazador dispara su arco junto a su mascota", 1600, 900),
+        "foto": "/assets/img/juego/clase-cazador.webp?v=3", "fondo": "/assets/img/juego/fondo-cazador.webp?v=3",
+        "accion": ("/assets/img/juego/accion-cazador.webp?v=3", "Un cazador dispara su arco junto a su mascota", 1600, 900),
         "lema": "Arco, trampas y una bestia fiel. Golpea desde lejos, nunca se queda quieto y nunca pelea solo.",
         "stats": [("Recurso", "Concentración"), ("Armadura", "mallas"), ("Alcance", "a distancia"), ("Dificultad", "media")],
         "papel": [
@@ -336,8 +336,8 @@ CLASES = [
     },
     {
         "slug": "picaro", "nombre": "Pícaro", "pill": "pic", "tipo": "Sigilo y dagas",
-        "foto": "/assets/img/juego/clase-picaro.webp?v=1", "fondo": "/assets/img/juego/fondo-picaro.webp",
-        "accion": ("/assets/img/juego/accion-picaro.webp?v=2", "Un pícaro se enfrenta a un mago ante el palacio de Ellandor", 1600, 900),
+        "foto": "/assets/img/juego/clase-picaro.webp?v=3", "fondo": "/assets/img/juego/fondo-picaro.webp?v=3",
+        "accion": ("/assets/img/juego/accion-picaro.webp?v=3", "Un pícaro se enfrenta a un mago ante el palacio de Ellandor", 1600, 900),
         "lema": "Sombras, dagas y veneno. Aparece por la espalda, aturde, remata con sus puntos de combo y desaparece.",
         "stats": [("Recurso", "Vigor"), ("Armadura", "cuero"), ("Alcance", "cuerpo a cuerpo"), ("Dificultad", "alta")],
         "papel": [
@@ -436,8 +436,8 @@ CLASES = [
     },
     {
         "slug": "brujo", "nombre": "Brujo", "pill": "bru", "tipo": "Males y demonios",
-        "foto": "/assets/img/juego/clase-brujo.webp?v=1", "fondo": "/assets/img/juego/fondo-brujo.webp",
-        "accion": ("/assets/img/juego/accion-brujo.webp?v=2", "Un brujo pelea junto a su demonio contra un druida en forma de gato", 1600, 900),
+        "foto": "/assets/img/juego/clase-brujo.webp?v=3", "fondo": "/assets/img/juego/fondo-brujo.webp?v=3",
+        "accion": ("/assets/img/juego/accion-brujo.webp?v=3", "Un brujo pelea junto a su demonio contra un druida en forma de gato", 1600, 900),
         "lema": "Males que consumen, fuego vil y un demonio a su lado. Se queda lejos y deja que el daño haga el trabajo.",
         "stats": [("Recurso", "Maná"), ("Armadura", "tela"), ("Alcance", "a distancia"), ("Dificultad", "media")],
         "papel": [
@@ -537,8 +537,8 @@ CLASES = [
     },
     {
         "slug": "druida", "nombre": "Druida", "pill": "dru", "tipo": "Cambia de forma",
-        "foto": "/assets/img/juego/clase-druida.webp?v=1", "fondo": "/assets/img/juego/fondo-druida.webp",
-        "accion": ("/assets/img/juego/accion-druida.webp", "Un druida se transforma en oso en mitad del bosque", 1600, 900),
+        "foto": "/assets/img/juego/clase-druida.webp?v=3", "fondo": "/assets/img/juego/fondo-druida.webp?v=3",
+        "accion": ("/assets/img/juego/accion-druida.webp?v=3", "Un druida se transforma en oso en mitad del bosque", 1600, 900),
         "lema": "Lechuza, gato montés u oso: la forma que necesite la pelea. El bosque lo cuida y él cuida del bosque.",
         "stats": [("Recurso", "Maná y formas"), ("Armadura", "cuero"), ("Alcance", "según la forma"), ("Dificultad", "alta")],
         "papel": [
