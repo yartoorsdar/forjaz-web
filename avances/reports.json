@@ -273,5 +273,16 @@
     "summary": "Marcos con el escudo de cada facción, macros estilo WoW, actitudes del Guerrero, entrada con correo, teclado propio de móvil, instructores, castillo en lo alto, calidad gráfica automática y carcaj de flechas mágicas. Llega en la próxima versión.",
     "cover": "img/actitudes.jpg",
     "chips": []
+  },
+  {
+    "slug": "tarde-08",
+    "short": "Tarde del 8",
+    "title": "Demonios a tu elección, diálogos ordenados y oficios con lecciones",
+    "date": "8 dic 2026 · tarde",
+    "order": "2026-12-08T15",
+    "status": "curso",
+    "summary": "El Brujo elige su demonio e invoca en combate, diálogos ordenados dentro del marco, lecciones de oficio, personajes sin roturas de lejos, pasos nítidos y ataque automático para Mago y Brujo. Llega en la próxima versión.",
+    "cover": "img/brujo_pc.jpg",
+    "chips": []
   }
 ]
