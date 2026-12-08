@@ -336,8 +336,8 @@ CLASES = [
     },
     {
         "slug": "picaro", "nombre": "Pícaro", "pill": "pic", "tipo": "Sigilo y dagas",
-        "foto": "/assets/img/juego/clase-picaro.webp?v=3", "fondo": "/assets/img/juego/fondo-picaro.webp?v=3",
-        "accion": ("/assets/img/juego/accion-picaro.webp?v=3", "Un pícaro se enfrenta a un mago ante el palacio de Ellandor", 1600, 900),
+        "foto": "/assets/img/juego/clase-picaro.webp?v=4", "fondo": "/assets/img/juego/fondo-picaro.webp?v=4",
+        "accion": ("/assets/img/juego/accion-picaro.webp?v=4", "Un pícaro ataca con sus dagas en la plaza de Ellandor", 1600, 900),
         "lema": "Sombras, dagas y veneno. Aparece por la espalda, aturde, remata con sus puntos de combo y desaparece.",
         "stats": [("Recurso", "Vigor"), ("Armadura", "cuero"), ("Alcance", "cuerpo a cuerpo"), ("Dificultad", "alta")],
         "papel": [
@@ -537,8 +537,8 @@ CLASES = [
     },
     {
         "slug": "druida", "nombre": "Druida", "pill": "dru", "tipo": "Cambia de forma",
-        "foto": "/assets/img/juego/clase-druida.webp?v=3", "fondo": "/assets/img/juego/fondo-druida.webp?v=3",
-        "accion": ("/assets/img/juego/accion-druida.webp?v=3", "Un druida se transforma en oso en mitad del bosque", 1600, 900),
+        "foto": "/assets/img/juego/clase-druida.webp?v=4", "fondo": "/assets/img/juego/fondo-druida.webp?v=4",
+        "accion": ("/assets/img/juego/accion-druida.webp?v=4", "Un druida se transforma en oso en mitad del bosque", 1600, 900),
         "lema": "Lechuza, gato montés u oso: la forma que necesite la pelea. El bosque lo cuida y él cuida del bosque.",
         "stats": [("Recurso", "Maná y formas"), ("Armadura", "cuero"), ("Alcance", "según la forma"), ("Dificultad", "alta")],
         "papel": [
