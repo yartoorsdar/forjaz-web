@@ -70,12 +70,12 @@
     },
     {
       "source": "/descargar/windows",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build27/Forjaz_build27_Windows.zip",
+      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build29/Forjaz_build29_Windows.zip",
       "permanent": false
     },
     {
       "source": "/descargar/windows/",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build27/Forjaz_build27_Windows.zip",
+      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build29/Forjaz_build29_Windows.zip",
       "permanent": false
     },
     {
