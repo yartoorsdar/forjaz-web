@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La forja de Orsik, el equipo rehecho y el botín en grupo · Forjaz</title>
+<meta name="description" content="Forja nueva con legendarias que se avivan, equipo rehecho por fases con 84 conjuntos que fabrican los jugadores, sorteo semanal JcJ, correo en el juego, tiradas de botín en grupo y voces nuevas para las seis razas. Llega en la próxima versión.">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+
+/* Diseño: libro de forja oscuro. Una columna de lectura, cabeceras de sección como placas de hierro con remache, estado por color de brasa. */
+:root{
+  color-scheme: dark;
+  --bg:#110f0d; --panel:#1b1814; --panel-2:#231f1a; --line:#3a3128; --fg:#e9e1d4; --muted:#a99c89;
+  --gold:#d6a64f; --ember:#e0662c; --ok:#6fbf73; --verif:#6aa7d8; --pend:#e3b341;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;margin:0;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 48px;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto}
+a{color:var(--gold)}
+header.hero{margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.2rem);padding-bottom:1.6rem;
+  background:radial-gradient(120% 80% at 50% 0%, #3a1f10 0%, var(--bg) 70%);margin-left:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)))}
+header.hero .wrap{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+h1{font-family:var(--display);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;margin:.3rem 0 .6rem;color:var(--gold);text-wrap:balance}
+h2{font-family:var(--display);font-size:1.35rem;line-height:1.25;margin:0;color:var(--gold);text-wrap:balance}
+h3{font-family:var(--display);font-size:1.05rem;color:var(--fg);margin:1.4rem 0 .4rem;letter-spacing:.02em}
+p{margin:.5rem 0}
+.lead{color:var(--muted);max-width:65ch}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:1.2rem}
+.summary div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem}
+.summary b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--fg)}
+.summary span{font-size:.85rem;color:var(--muted)}
+nav.toc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:1.4rem 0}
+nav.toc h2{font-size:1rem;margin-bottom:.5rem}
+nav.toc ol{margin:0;padding-left:1.4rem;columns:2 260px;column-gap:1.6rem}
+nav.toc li{break-inside:avoid;margin:.15rem 0}
+nav.toc a{text-decoration:none;color:var(--fg)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--gold);text-decoration:underline}
+.tag{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px;border-radius:3px;margin-left:.35rem;vertical-align:2px;border:1px solid currentColor}
+.t-ok{color:var(--ok)} .t-ver{color:var(--verif)} .t-pend{color:var(--pend)}
+section{margin-top:2.6rem;scroll-margin-top:12px}
+.plate{display:flex;align-items:center;gap:.7rem;padding:.65rem .9rem;background:linear-gradient(180deg,#2a241d,#1d1915);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px}
+.plate .rivet{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2d18c,#7a5a24);flex:none}
+.plate .num{font-family:var(--mono);color:var(--muted);font-size:.8rem;margin-left:auto}
+.estado{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:1rem 0}
+.estado>div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:.6rem .85rem;min-width:0}
+.estado h4{margin:0 0 .3rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.estado ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.estado li{margin:.2rem 0}
+.c-ok{--c:var(--ok)} .c-ver{--c:var(--verif)} .c-pend{--c:var(--pend)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin:.8rem 0}
+figure{margin:0 0 10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+.gal figure{margin:0}
+figure img{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.84rem;color:var(--muted);padding:.45rem .6rem;line-height:1.4}
+.tbl{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel-2);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.banner{background:#2a1a0f;border:1px solid var(--ember);border-radius:6px;padding:.7rem .9rem;margin:.4rem 0 .8rem;max-width:70ch}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+
+
+</style>
+<style>
+.fh-nav{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.fh-nav .fh-in,.fh-foot .fh-in{max-width:1120px;margin:0 auto;padding:0 18px}
+.fh-nav .fh-in{display:flex;align-items:center;gap:14px;height:100%}
+.fh-foot{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:3rem}
+body{background-image:none}
+[hidden]:not([hidden=until-found i]){display:none!important}
+img{max-width:100%}
+</style>
+</head><body>
+<div class="fh-nav"><div class="fh-in">
+  <a class="fh-brand" href="/"><img src="/assets/img/icon-192.png?v=2" alt="" width="38" height="38"><span>Forjaz</span></a>
+  <button class="fh-burger" aria-expanded="false" aria-controls="menu">MENÚ</button>
+  <nav class="fh-links" id="menu" aria-label="Principal">
+    <a href="/#juego">El juego</a><a href="/clases/">Clases</a><a href="/#mundo">Mundo</a><a href="/#arena">Arena</a><a href="/#oficios">Oficios y comercio</a><a href="/#descargar">Descargar</a><a href="/probar/">Probar en Play</a><a href="/#galeria">Galería</a><a href="/multimedia/">Multimedia</a><a href="/avances/" aria-current="page">Avances</a><a href="/changelog/">Changelog</a><a href="/discord/" target="_blank" rel="noopener"><svg viewBox="0 0 127.14 96.36" width="17" height="13" aria-hidden="true" style="vertical-align:-1px;margin-right:6px"><path fill="#8c9bff" d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></svg>Discord</a>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap"><div class="eyebrow">Forjaz · informe de la sesión · 8 al 10-dic-2026, noche</div><h1>La forja de Orsik, el equipo rehecho y el botín en grupo</h1>
+<div class="banner">Informe anterior: <a href="https://forjaz.app/avances/tarde-08/">Tarde del 8</a>. Todo lo de este informe llega en la próxima versión: aún no está publicado.</div>
+<p class="lead">Dos noches seguidas de trabajo: una forja nueva con legendarias que se avivan, todo el equipo del juego rehecho por fases (Brasa, Llama e Incendio) con conjuntos que fabrican los jugadores, un sorteo semanal para quien juega JcJ, correo dentro del juego, tiradas de botín en grupo al estilo clásico y voces nuevas para las seis razas.</p>
+<div class="summary"><div><b>6</b><span>bloques de mejoras</span></div><div><b>2664</b><span>pruebas en verde</span></div><div><b>84</b><span>conjuntos nuevos fabricables</span></div><div><b>PC y móvil</b><span>revisado en las dos interfaces</span></div></div></div></header>
+<div class="wrap"><nav class="toc" aria-label="Índice"><h2>Índice</h2><ol>
+<li><a href="#s1">La forja de Orsik</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#s2">Equipo rehecho: fases, conjuntos y legendarias</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#s3">Correo, avisos y reinicio de mazmorras</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#s4">Botín en grupo</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#s5">Voces nuevas de las seis razas</a> <span class="tag t-ok">hecho</span></li>
+<li><a href="#s6">Pulido de combate e interfaz</a> <span class="tag t-ok">hecho</span></li>
+</ol></nav>
+
+<section id="s1"><div class="plate"><span class="rivet"></span><h2>La forja de Orsik</h2><span class="num">forja</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Orsik, el maestro forjador, estrena ventana con cuatro pestañas: <b>Forjar</b>, <b>Crisol</b>, <b>Piedras</b> y <b>Aspecto</b>. Al forjar pones una pieza base y una donante del mismo tipo: la ventana enseña cada estadística con su valor y su máximo, y una vista previa de lo que pasará (+N en verde, −N en rojo) antes de confirmar. Cada estadística tiene su propia piedra, el Crisol funde lo que sobra en esquirlas y brasas, y forjar tarda 2 segundos con su barra, su sonido de martilleo y el gesto de frotarse las manos: moverse o entrar en combate lo cancela sin gastar nada. Una pieza que llega a la perfección se anuncia como <b>Obra Maestra</b>. Solo las armas pueden volverse <b>legendarias</b>: con el Fuego eterno se avivan y ganan entre un 20 y un 30 % sobre la épica.</p>
+<div class="gal">
+<figure><img src="img/legendario_pc_4_forja_arma_morada_a_un_paso.jpg" alt="Ventana de la forja de Orsik con base y donante." loading="lazy"><figcaption>Forjar: base, donante y vista previa del resultado.</figcaption></figure>
+<figure><img src="img/legendario_movil_4_forja_arma_morada_a_un_paso.jpg" alt="La forja en el móvil." loading="lazy"><figcaption>La misma ventana en el móvil.</figcaption></figure>
+<figure><img src="img/legendaria_avivada_pc.jpg" alt="Arma legendaria avivada en la forja." loading="lazy"><figcaption>Un arma avivada a legendaria.</figcaption></figure>
+<figure><img src="img/forja_tiempo_montura_anim2.jpg" alt="Personaje frotándose las manos con un brillo leve." loading="lazy"><figcaption>El gesto de trabajo, con un brillo leve en las manos.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Ventana nueva con Forjar, Crisol, Piedras y Aspecto.</li><li>Forja con tiempo, cancelable y validada por el servidor.</li><li>Obra Maestra, trofeos de caza y legendarias solo en armas.</li><li>Tiendas con panel de detalle y botones más legibles.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil de cada caso.</li><li>Pruebas automáticas de las reglas de forja.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probar el ritmo de la forja con jugadores reales.</li></ul></div></div></section>
+
+<section id="s2"><div class="plate"><span class="rivet"></span><h2>Equipo rehecho: fases, conjuntos y legendarias</h2><span class="num">equipo</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>El equipo ahora pesa de verdad: del nivel 1 al 10 casi no cambia nada (se aprende a jugar la clase) y desde el 11 cada mejora se nota, hasta que a nivel 25 las piezas raras y épicas son imprescindibles. El contenido llega por <b>fases</b>, Brasa, Llama e Incendio, cada una algo más fuerte; al abrirse una fase nueva, fabricar lo de la anterior cuesta menos. <b>Ningún vendedor vende conjuntos</b>: hay 84 conjuntos nuevos (de clase y genéricos, para JcJ y JcE) que fabrican los jugadores con materiales de mazmorra o con los Lingotes del Foso que se compran con puntos de arena, y todos sus bonos dan cifras fijas. Las legendarias son <b>armas destinadas</b>, una por clase y camino; su receta sale del jefe final de las mazmorras más altas, con protección contra la mala suerte. Quien juega JcJ entra cada semana en un <b>sorteo</b> por boletos que reparte recetas por correo. Además, catorce <b>épicas del mundo</b> (anillos, capas, collares y abalorios con poder propio) caen muy de vez en cuando en las zonas altas, y solo se liga lo que cae dentro de una mazmorra.</p>
+<div class="gal">
+<figure><img src="img/fases_pc_oficio.jpg" alt="Receta de oficio con el coste según la fase." loading="lazy"><figcaption>Una receta de fase, con su coste según la fase abierta.</figcaption></figure>
+<figure><img src="img/fases_movil_ysolde.jpg" alt="Ysolde vendiendo Lingotes del Foso en el móvil." loading="lazy"><figcaption>Ysolde ya solo vende Lingotes del Foso.</figcaption></figure>
+<figure><img src="img/sets_ficha_pieza_pc.jpg" alt="Ficha de una pieza de conjunto con sus bonos." loading="lazy"><figcaption>Pieza de conjunto con bonos en cifras fijas.</figcaption></figure>
+<figure><img src="img/sets_oficio_receta_movil.jpg" alt="Receta de conjunto en el móvil." loading="lazy"><figcaption>La receta del conjunto en el oficio, en el móvil.</figcaption></figure>
+<figure><img src="img/sorteo_ventana_pc.jpg" alt="Ventana JcJ con los boletos del sorteo semanal." loading="lazy"><figcaption>Boletos y papeletas del sorteo semanal JcJ.</figcaption></figure>
+<figure><img src="img/sorteo_correo_movil.jpg" alt="Premio del sorteo llegado por correo." loading="lazy"><figcaption>El premio llega por correo.</figcaption></figure>
+<figure><img src="img/mundo_pc_campana.jpg" alt="Ficha de la Campana del Silencio, épica del mundo." loading="lazy"><figcaption>La Campana del Silencio, una de las épicas del mundo.</figcaption></figure>
+<figure><img src="img/poder_1_arma_legendaria_pc.jpg" alt="Ficha de un arma legendaria." loading="lazy"><figcaption>Ficha de un arma legendaria con el poder nuevo.</figcaption></figure>
+</div>
+<p>Para que el JcJ siga parejo, cada camino de cada clase se niveló con miles de duelos simulados: los dieciséis caminos de daño quedan entre el 44 y el 62 % de victorias, con duelos de 43 a 58 segundos. Los monstruos de nivel alto pegan más fuerte para acompañar al equipo nuevo, y se corrigió el reflejo de hechizos, que devolvía unas diez veces más daño de la cuenta.</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Curva de poder del equipo por nivel.</li><li>Fases con coste de fabricación decreciente.</li><li>84 conjuntos fabricables y bonos fijos.</li><li>Armas destinadas, sorteo JcJ y épicas del mundo.</li><li>Nivelación JcJ por camino y monstruos recalibrados.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Simulaciones de daño y de duelos por camino.</li><li>Capturas en PC y móvil de fases, conjuntos y sorteo.</li><li>Pruebas automáticas de todas las reglas nuevas.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Simular las mazmorras de nivel medio.</li><li>Armaduras visibles propias para cada fase.</li></ul></div></div></section>
+
+<section id="s3"><div class="plate"><span class="rivet"></span><h2>Correo, avisos y reinicio de mazmorras</h2><span class="num">mundo</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Cada personaje tiene su <b>buzón</b>: llegan cartas con objetos y oro adjuntos (premios del sorteo, ventas del mercado, regalos) y se recogen desde una ventana propia. Antes de un mantenimiento sale un <b>cartel con cuenta atrás</b> y avisos en el chat a los 30, 10, 5 y 1 minutos. Y las mazmorras se reinician cada día a las 00:00 de Guatemala, con su aviso al entrar.</p>
+<div class="gal">
+<figure><img src="img/correo_ventana_pc.jpg" alt="Ventana del correo en PC." loading="lazy"><figcaption>El buzón con una carta y su adjunto.</figcaption></figure>
+<figure><img src="img/correo_ventana_movil.jpg" alt="Ventana del correo en el móvil." loading="lazy"><figcaption>El buzón en el móvil.</figcaption></figure>
+<figure><img src="img/aviso_reinicio_pc.jpg" alt="Cartel con la cuenta atrás del reinicio del servidor." loading="lazy"><figcaption>Cuenta atrás antes de un mantenimiento.</figcaption></figure>
+<figure><img src="img/reinicio_mazmorra_movil.jpg" alt="Aviso de reinicio de mazmorra en el móvil." loading="lazy"><figcaption>Aviso del reinicio diario de la mazmorra.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Correo por personaje con adjuntos.</li><li>Avisos de mantenimiento con cuenta atrás.</li><li>Reinicio diario de mazmorras.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Un primer mantenimiento real con jugadores conectados.</li></ul></div></div></section>
+
+<section id="s4"><div class="plate"><span class="rivet"></span><h2>Botín en grupo</h2><span class="num">grupo</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Cuando cae algo bueno en grupo, a cada uno le sale una fila para tirar: <b>«Lo necesito»</b> (dado), <b>«Lo quiero»</b> (moneda) o <b>«Paso»</b>. «Lo necesito» solo se ofrece si tu clase y tu tipo de armadura pueden usar la pieza. El líder elige el <b>modo de botín</b>: tirada de grupo (el de serie), libre para todos o maestro del botín, y desde qué calidad se tira (poco común de serie). El líder también puede <b>ceder el mando</b> a otro miembro con clic derecho en su fila (o pulsación larga en el móvil), y lleva una corona dorada. En grupo las misiones se comparten y la experiencia llega completa.</p>
+<div class="gal">
+<figure><img src="img/tirada_pc.jpg" alt="Filas de tirada de botín en PC." loading="lazy"><figcaption>Las filas de tirada, en PC.</figcaption></figure>
+<figure><img src="img/tirada_movil.jpg" alt="Filas de tirada de botín en el móvil." loading="lazy"><figcaption>Las mismas filas en el móvil.</figcaption></figure>
+<figure><img src="img/botin_menu_pc.jpg" alt="Menú del modo de botín del líder." loading="lazy"><figcaption>El líder elige el modo de botín.</figcaption></figure>
+<figure><img src="img/lider_menu_pc.jpg" alt="Menú del compañero con la opción Hacer líder." loading="lazy"><figcaption>«Hacer líder» desde la fila del compañero.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Tiradas «Lo necesito», «Lo quiero» y «Paso».</li><li>Modos de botín y calidad mínima.</li><li>Ceder el liderazgo.</li><li>Misiones compartidas y experiencia completa.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil.</li><li>Pruebas automáticas de las reglas de reparto.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probarlo con dos jugadores reales en una mazmorra.</li></ul></div></div></section>
+
+<section id="s5"><div class="plate"><span class="rivet"></span><h2>Voces nuevas de las seis razas</h2><span class="num">sonido</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Las doce voces de los personajes (hombre y mujer de cada raza) se rehicieron en español latino, con un carácter propio para cada pueblo: nórdicos graves y roncos, no muertos de ultratumba, goblins con voz de criatura traviesa, umbríos como villanos de dibujos animados, humanos solemnes y elegantes, y elfos con <b>acento ruso</b>. Cada personaje tiene frases al lanzar hechizos, al recibir golpes, en reposo y al morir.</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Doce voces nuevas, una por raza y género.</li><li>Ninguna voz repetida entre razas.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Escuchadas y elegidas una por una.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Oírlas en partida junto a los efectos de combate.</li></ul></div></div></section>
+
+<section id="s6"><div class="plate"><span class="rivet"></span><h2>Pulido de combate e interfaz</h2><span class="num">interfaz</span></div>
+<p><span class="tag t-pend">llega en la próxima versión</span></p>
+<p>Al matar a tu objetivo pasas solo al siguiente enemigo cercano, y las placas de nombre se apilan sin taparse cuando hay muchos monstruos juntos. Las actitudes del Guerrero se quitan volviendo a pulsar la activa. La barra de formas y actitudes estrena casillas con brillo animado, los botones se leen mejor en todas las ventanas, las filas de iconos llevan marco común y las farolas élficas brillan de verdad. Las mascotas y las formas del Druida caminan sin tirones y pisan el terreno.</p>
+<div class="gal">
+<figure><img src="img/objetivo_pc.jpg" alt="Cambio automático de objetivo al matar." loading="lazy"><figcaption>Objetivo siguiente al matar.</figcaption></figure>
+<figure><img src="img/placas_pc.jpg" alt="Placas de nombre apiladas." loading="lazy"><figcaption>Placas apiladas sin taparse.</figcaption></figure>
+</div>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Objetivo siguiente y placas apiladas.</li><li>Quitar la actitud del Guerrero.</li><li>Barra de formas, botones, iconos y farolas.</li><li>Movimiento de mascotas y formas del Druida.</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Capturas en PC y móvil.</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probar el cambio de objetivo en mazmorras llenas.</li></ul></div></div></section>
+
+
+</div>
+
+
+<div class="fh-foot"><div class="fh-in">
+  <b>FORJAZ</b>
+  <p>Juego en desarrollo. Las capturas y textos son del propio proyecto.<br><a href="/avances/">← Todos los avances</a> · <a href="/">Inicio</a></p>
+</div></div>
+<script src="/assets/js/site.js" defer></script>
+</body></html>
