@@ -84,6 +84,8 @@
 .fh-dls li{margin:.3em 0}
 .fh-gplay{display:inline-flex;align-items:center;gap:12px;padding:9px 22px 9px 16px;background:#000;border:1px solid #a6a6a6;border-radius:10px;color:#fff;text-decoration:none;transition:filter .15s,transform .15s}
 .fh-gplay:hover{filter:brightness(1.25);color:#fff}
+.fh-gplay.fh-dc{background:#5865f2;border-color:#7983f5;box-shadow:0 4px 18px rgba(88,101,242,.45)}
+.fh-gplay.fh-dc:hover{filter:brightness(1.12)}
 .fh-gplay:active{transform:translateY(1px)}
 .fh-gplay span{display:flex;flex-direction:column;line-height:1.05;font-family:Arial,Helvetica,sans-serif;font-size:1.55rem;font-weight:600;letter-spacing:.01em}
 .fh-gplay small{font-size:.72rem;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
