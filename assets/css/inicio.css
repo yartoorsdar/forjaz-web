@@ -86,6 +86,16 @@
 .fh-gplay:hover{filter:brightness(1.25);color:#fff}
 .fh-gplay.fh-dc{background:#5865f2;border-color:#7983f5;box-shadow:0 4px 18px rgba(88,101,242,.45)}
 .fh-gplay.fh-dc:hover{filter:brightness(1.12)}
+.fh-gplay.fh-play{background:linear-gradient(180deg,#3a2613,#1c1209);border-color:#d6a64f;box-shadow:0 0 0 rgba(214,166,79,0);animation:fh-brillo 2.6s ease-in-out infinite}
+.fh-gplay.fh-play:hover{filter:brightness(1.2)}
+.fh-play-ic{position:relative;flex:none;width:40px;height:40px;border-radius:50%;display:grid!important;place-items:center;background:linear-gradient(180deg,#f6dc8e,#c08a2e);box-shadow:0 0 12px rgba(246,200,110,.55)}
+.fh-play-ic svg{margin-left:3px;transition:transform .2s}
+.fh-play-ic::before,.fh-play-ic::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #f3cf7a;animation:fh-onda 2s ease-out infinite}
+.fh-play-ic::after{animation-delay:1s}
+.fh-gplay.fh-play:hover .fh-play-ic svg{transform:scale(1.18)}
+@keyframes fh-onda{0%{transform:scale(1);opacity:.85}100%{transform:scale(1.9);opacity:0}}
+@keyframes fh-brillo{0%,100%{box-shadow:0 0 6px rgba(214,166,79,.15)}50%{box-shadow:0 0 22px rgba(214,166,79,.55)}}
+@media(prefers-reduced-motion:reduce){.fh-gplay.fh-play,.fh-play-ic::before,.fh-play-ic::after{animation:none}}
 .fh-gplay:active{transform:translateY(1px)}
 .fh-gplay span{display:flex;flex-direction:column;line-height:1.05;font-family:Arial,Helvetica,sans-serif;font-size:1.55rem;font-weight:600;letter-spacing:.01em}
 .fh-gplay small{font-size:.72rem;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
