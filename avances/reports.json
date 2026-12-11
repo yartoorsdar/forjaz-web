@@ -317,5 +317,16 @@
     "summary": "Casas del centro el doble de grandes, menos hordas y más separadas que reaparecen antes, un Brujo rehecho con tres ramas claras y cinco arreglos.",
     "cover": "img/brujo_drenar.jpg",
     "chips": []
+  },
+  {
+    "slug": "madrugada-11",
+    "short": "Madrugada del 11",
+    "title": "Madrugada del 11 de diciembre",
+    "date": "11 dic 2026 · madrugada",
+    "order": "2026-12-11T02",
+    "status": "cerrado",
+    "summary": "El Rompefilas de Incendio, el set JcJ de fase 3 del Guerrero, estrena armadura propia hecha para el juego.",
+    "cover": "img/brasa_frente.jpg",
+    "chips": []
   }
 ]
