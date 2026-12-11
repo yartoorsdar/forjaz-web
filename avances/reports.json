@@ -306,5 +306,16 @@
     "summary": "Nivelación del daño entre las seis clases: duelos casi todos entre el 41 % y el 62 % de victorias; ajuste ya en el servidor sin actualizar la app.",
     "cover": "/assets/img/juego/accion-guerrero.webp",
     "chips": []
+  },
+  {
+    "slug": "tarde-10",
+    "short": "Tarde del 10",
+    "title": "Tarde del 10 de diciembre",
+    "date": "10 dic 2026 · tarde",
+    "order": "2026-12-10T18",
+    "status": "cerrado",
+    "summary": "Nombres de NPC ordenados, obreros de verdad en el Paso del Alba, canalizados con la mano extendida y registro de misiones a dos columnas.",
+    "cover": "img/canal.jpg",
+    "chips": []
   }
 ]
