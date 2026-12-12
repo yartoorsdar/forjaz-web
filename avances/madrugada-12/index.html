@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Las tierras de nacimiento crecen · Forjaz</title>
+<meta name="description" content="Cuatro comienzos de raza mucho más grandes, con pirámide, casas y cripta que se recorren, 48 misiones hasta la montura y marcos claros en la barra.">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+
+
+
+/* Diseño: libro de forja oscuro. Una columna de lectura, cabeceras de sección como placas de hierro con remache, estado por color de brasa. */
+:root{
+  color-scheme: dark;
+  --bg:#110f0d; --panel:#1b1814; --panel-2:#231f1a; --line:#3a3128; --fg:#e9e1d4; --muted:#a99c89;
+  --gold:#d6a64f; --ember:#e0662c; --ok:#6fbf73; --verif:#6aa7d8; --pend:#e3b341; --curso:#e0662c;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 48px;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto}
+a{color:var(--gold)}
+header.hero{margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.2rem);padding-bottom:1.6rem;
+  background:radial-gradient(120% 80% at 50% 0%, #3a1f10 0%, var(--bg) 70%);margin-left:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)))}
+header.hero .wrap{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+h1{font-family:var(--display);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;margin:.3rem 0 .6rem;color:var(--gold);text-wrap:balance}
+h2{font-family:var(--display);font-size:1.35rem;line-height:1.25;margin:0;color:var(--gold);text-wrap:balance}
+h3{font-family:var(--display);font-size:1.05rem;color:var(--fg);margin:1.4rem 0 .4rem;letter-spacing:.02em}
+p{margin:.5rem 0}
+.lead{color:var(--muted);max-width:65ch}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:1.2rem}
+.summary div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem}
+.summary b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--fg)}
+.summary span{font-size:.85rem;color:var(--muted)}
+nav.toc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:1.4rem 0}
+nav.toc h2{font-size:1rem;margin-bottom:.5rem}
+nav.toc ol{margin:0;padding-left:1.4rem;columns:2 260px;column-gap:1.6rem}
+nav.toc li{break-inside:avoid;margin:.15rem 0}
+nav.toc a{text-decoration:none;color:var(--fg)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--gold);text-decoration:underline}
+.tag{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px;border-radius:3px;margin-left:.35rem;vertical-align:2px;border:1px solid currentColor}
+.t-ok{color:var(--ok)} .t-ver{color:var(--verif)} .t-pend{color:var(--pend)}
+section{margin-top:2.6rem;scroll-margin-top:12px}
+.plate{display:flex;align-items:center;gap:.7rem;padding:.65rem .9rem;background:linear-gradient(180deg,#2a241d,#1d1915);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px}
+.plate .rivet{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2d18c,#7a5a24);flex:none}
+.plate .num{font-family:var(--mono);color:var(--muted);font-size:.8rem;margin-left:auto}
+.estado{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:1rem 0}
+.estado>div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:.6rem .85rem;min-width:0}
+.estado h4{margin:0 0 .3rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.estado ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.estado li{margin:.2rem 0}
+.c-ok{--c:var(--ok)} .c-ver{--c:var(--verif)} .c-pend{--c:var(--pend)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin:.8rem 0}
+figure{margin:0 0 10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+.gal figure{margin:0}
+figure img{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.84rem;color:var(--muted);padding:.45rem .6rem;line-height:1.4}
+.tbl{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel-2);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin:.6rem 0}
+.cats span{background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:.15rem .7rem;font-size:.88rem}
+.cats span.star{border-color:var(--ember);color:#f2b48f}
+.note{border-left:3px solid var(--verif);background:var(--panel);padding:.6rem .9rem;border-radius:0 6px 6px 0;margin:.8rem 0;font-size:.95rem}
+.banner{background:#2a1a0f;border:1px solid var(--ember);border-radius:6px;padding:.7rem .9rem;margin:.4rem 0 .8rem;max-width:70ch}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+
+
+</style>
+<style>
+.fh-nav{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.fh-nav .fh-in,.fh-foot .fh-in{max-width:1120px;margin:0 auto;padding:0 18px}
+.fh-nav .fh-in{display:flex;align-items:center;gap:14px;height:100%}
+.fh-foot{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:3rem}
+body{background-image:none}
+[hidden]:not([hidden=until-found i]){display:none!important}
+img{max-width:100%}
+</style>
+</head><body>
+<div class="fh-nav"><div class="fh-in">
+  <a class="fh-brand" href="/"><img src="/assets/img/icon-192.png?v=2" alt="" width="38" height="38"><span>Forjaz</span></a>
+  <button class="fh-burger" aria-expanded="false" aria-controls="menu">MENÚ</button>
+  <nav class="fh-links" id="menu" aria-label="Principal">
+    <a href="/#juego">El juego</a><a href="/clases/">Clases</a><a href="/#mundo">Mundo</a><a href="/#arena">Arena</a><a href="/#oficios">Oficios y comercio</a><a href="/#descargar">Descargar</a><a href="/probar/">Probar en Play</a><a href="/#galeria">Galería</a><a href="/multimedia/">Multimedia</a><a href="/avances/" aria-current="page">Avances</a><a href="/changelog/">Changelog</a><a href="/discord/" target="_blank" rel="noopener"><svg viewBox="0 0 127.14 96.36" width="17" height="13" aria-hidden="true" style="vertical-align:-1px;margin-right:6px"><path fill="#8c9bff" d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></svg>Discord</a>
+  </nav>
+</div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">Forjaz · informe de la sesión · 12-dic-2026, madrugada</div><h1>Las tierras de nacimiento crecen</h1><div class="banner">Informe anterior: <a href="https://forjaz.app/avances/musica-11/">Cada tierra con su música</a>.</div><p class="lead">Cuatro comienzos de raza rehechos a otra escala, con edificios en los que se entra y misiones hasta la primera montura. Llegará al juego con la próxima versión.</p><div class="summary"><div><b>×5</b><span>la pirámide de Kalanik</span></div><div><b>×3 y ×4</b><span>las cuatro tierras</span></div><div><b>48</b><span>misiones de comienzo</span></div><div><b>2</b><span>colores de marco</span></div></div></div></header><div class="wrap"><nav class="toc" aria-label="Índice"><h2>Índice</h2><ol><li><a href="#t1">Ruinas de Kalanik: la pirámide que se sube</a></li><li><a href="#t2">Cuerno Helado: un pueblo en la nieve</a></li><li><a href="#t3">Velaluna, ahora con luz</a></li><li><a href="#t4">La cripta de los no muertos</a></li><li><a href="#t5">Doce misiones por comienzo</a></li><li><a href="#t6">Hechizos en oro, objetos en jade</a></li></ol></nav><section id="t1"><div class="plate"><span class="rivet"></span><h2>Ruinas de Kalanik: la pirámide que se sube</h2></div><p>La tierra de los Itches es ahora unas cuatro veces mayor y su pirámide, cinco. Por fuera se trepa hasta la cima; por dentro hay un corredor de murales y una cámara.</p><div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Pirámide ×5 con murales pintados, corredor y cámara</li><li>Volcán ×3 con ríos de lava que se mueven y un cauce de lava junto a la selva</li><li>Siete casas de palma ×4, abiertas y con vecinos dentro, y una puerta de entrada monumental</li><li>Misiones propias: buscar dentro del templo, jugar a la pelota y subir una ofrenda al volcán</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Se sube entera la escalinata y se llega a pie a la cámara</li><li>Se entra en las siete casas</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Medirlo en el teléfono</li></ul></div></div><div class="gal"><figure><img src="img/kalanik_piramide.jpg" alt="La pirámide con el volcán Ahkúl detrás" loading="lazy"><figcaption>La pirámide con el volcán Ahkúl detrás</figcaption></figure><figure><img src="img/kalanik_puerta.jpg" alt="La nueva puerta de la garganta" loading="lazy"><figcaption>La nueva puerta de la garganta</figcaption></figure><figure><img src="img/kalanik_corredor.jpg" alt="El corredor de los murales" loading="lazy"><figcaption>El corredor de los murales</figcaption></figure><figure><img src="img/kalanik_cima.jpg" alt="El altar de las ofrendas, en la cima" loading="lazy"><figcaption>El altar de las ofrendas, en la cima</figcaption></figure><figure><img src="img/kalanik_lava.jpg" alt="El cauce de lava" loading="lazy"><figcaption>El cauce de lava</figcaption></figure><figure><img src="img/kalanik_casa.jpg" alt="Casas a tamaño de persona" loading="lazy"><figcaption>Casas a tamaño de persona</figcaption></figure></div></section><section id="t2"><div class="plate"><span class="rivet"></span><h2>Cuerno Helado: un pueblo en la nieve</h2></div><p>La tierra nórdica crece al triple y deja de ser un campamento.</p><div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Sala del hidromiel y cuatro cabañas, todas con interior</li><li>Lago helado con muelle, barca y agujeros de pesca</li><li>Altar, cantera y senderos pisados en la nieve</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Se entra a pie en la sala y en las cabañas</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Medirlo en el teléfono</li></ul></div></div><div class="gal"><figure><img src="img/cuerno_general.jpg" alt="Vista del valle" loading="lazy"><figcaption>Vista del valle</figcaption></figure><figure><img src="img/cuerno_lago.jpg" alt="El lago helado" loading="lazy"><figcaption>El lago helado</figcaption></figure></div></section><section id="t3"><div class="plate"><span class="rivet"></span><h2>Velaluna, ahora con luz</h2></div><p>El bosque de los umbríos era demasiado oscuro. Se quitaron la niebla y el halo morado, la luna alumbra mucho más y el bosque mide el triple.</p><div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Sin niebla densa ni halo morado</li><li>Luz de luna clara entre árboles gigantes</li><li>Estanque, círculo de la luna, jardín, observatorio y cementerio</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Probado en partida</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Medirlo en el teléfono: es la zona con más árboles</li></ul></div></div><div class="gal"><figure><img src="img/velaluna_estanque.jpg" alt="El estanque del bosque" loading="lazy"><figcaption>El estanque del bosque</figcaption></figure></div></section><section id="t4"><div class="plate"><span class="rivet"></span><h2>La cripta de los no muertos</h2></div><p>Donde despiertan los no muertos ya no es un sótano: la cripta es el triple de grande y tiene una escalera ancha hasta el bosque.</p><div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Nave con columnas, lámparas y campamento</li><li>Escalera y pórtico de salida nuevos</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Se sale a pie de la cripta al bosque</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Medirlo en el teléfono</li></ul></div></div><div class="gal"><figure><img src="img/fosa_entrada.jpg" alt="La salida, vista desde el bosque" loading="lazy"><figcaption>La salida, vista desde el bosque</figcaption></figure><figure><img src="img/fosa_escalera.jpg" alt="La escalera, vista desde dentro" loading="lazy"><figcaption>La escalera, vista desde dentro</figcaption></figure></div></section><section id="t5"><div class="plate"><span class="rivet"></span><h2>Doce misiones por comienzo</h2></div><p>Cada una de estas cuatro tierras tiene su propia historia en doce misiones, con tareas de su cultura. La última, a nivel 5, te envía al establo a elegir montura.</p><div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>48 misiones en total, 20 de ellas nuevas</li><li>Dos misiones de la hechicera marchita que no se podían terminar vuelven a tener a su enemiga</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Todos los objetivos existen y se puede llegar a ellos a pie</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Jugar las cuatro cadenas enteras con personajes nuevos</li></ul></div></div><div class="gal"></div></section><section id="t6"><div class="plate"><span class="rivet"></span><h2>Hechizos en oro, objetos en jade</h2></div><p>Los marcos de la barra tenían muchos colores y confundían. Ahora hay dos.</p><div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Todos los hechizos llevan marco dorado</li><li>Pociones, comida, objetos equipados y de misión llevan marco verde jade</li></ul></div><div class="c-ver"><h4>Verificado</h4><ul><li>Revisado en ordenador y en formato de móvil</li></ul></div><div class="c-pend"><h4>Pendiente</h4><ul><li>Probarlo en un teléfono real</li></ul></div></div><div class="gal"><figure><img src="img/barra_movil.jpg" alt="La barra de móvil: solo el objeto equipado lleva jade" loading="lazy"><figcaption>La barra de móvil: solo el objeto equipado lleva jade</figcaption></figure></div></section></div>
+<div class="fh-foot"><div class="fh-in">
+  <b>FORJAZ</b>
+  <p>Juego en desarrollo. Las capturas y textos son del propio proyecto.<br><a href="/avances/">← Todos los avances</a> · <a href="/">Inicio</a></p>
+</div></div>
+<script src="/assets/js/site.js" defer></script>
+</body></html>

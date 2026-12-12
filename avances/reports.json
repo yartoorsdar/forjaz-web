@@ -350,5 +350,16 @@
     "summary": "Tres zonas de nacimiento estrenan música propia y el paso de un lugar a otro ya no tiene cortes. Se pueden escuchar aquí.",
     "cover": "img/musica_cuerno_helado.jpg",
     "chips": []
+  },
+  {
+    "slug": "madrugada-12",
+    "short": "Madrugada del 12",
+    "title": "Las tierras de nacimiento crecen",
+    "date": "12 dic 2026 · madrugada",
+    "order": "2026-12-12T02",
+    "status": "cerrado",
+    "summary": "Cuatro comienzos de raza mucho más grandes, con pirámide, casas y cripta que se recorren, 48 misiones hasta la montura y marcos claros en la barra.",
+    "cover": "img/kalanik_piramide.jpg",
+    "chips": []
   }
 ]
