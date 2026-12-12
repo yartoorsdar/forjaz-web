@@ -56,21 +56,6 @@
     if(e.key==='Escape')close(); else if(e.key==='ArrowLeft')show(idx-1); else if(e.key==='ArrowRight')show(idx+1);
   });
 
-  // música: solo con botón, nunca automática
-  var cur=null;
-  $$('.track').forEach(function(t){
-    var btn=$('.play',t), bar=$('.bar i',t), au=null;
-    btn.addEventListener('click',function(){
-      if(!au){au=new Audio(t.getAttribute('data-src'));au.preload='none';au.loop=false;
-        au.addEventListener('timeupdate',function(){if(au.duration)bar.style.width=(100*au.currentTime/au.duration)+'%'});
-        au.addEventListener('ended',function(){btn.setAttribute('aria-pressed','false');btn.textContent='▶';bar.style.width='0'});
-        t._au=au;}
-      if(cur&&cur!==t){cur._au.pause();var b=$('.play',cur);b.setAttribute('aria-pressed','false');b.textContent='▶'}
-      if(au.paused){au.play();btn.setAttribute('aria-pressed','true');btn.textContent='❚❚';cur=t}
-      else{au.pause();btn.setAttribute('aria-pressed','false');btn.textContent='▶'}
-    });
-  });
-
   // «Ver el tráiler» baja hasta él y lo pone en marcha
   var tv=$('#trailer video');
   if(tv)$$('a[href$="#trailer"]').forEach(function(a){a.addEventListener('click',function(){tv.play().catch(function(){})})});

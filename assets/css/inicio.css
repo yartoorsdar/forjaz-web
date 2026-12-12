@@ -59,7 +59,8 @@
 .fh-plaza{--techo:#1c3346;--suelo:#1b3a2c;--luz:#c9f0a0}
 .fh-arena{--techo:#1b3a2c;--suelo:#3a2413;--luz:#ffc46b}
 .fh-bosque{--techo:#3a2413;--suelo:#142a1d;--luz:#f2b3f0}
-.fh-mazm{--techo:#142a1d;--suelo:#21100c;--luz:#ff9a5c}
+.fh-selva{--techo:#142a1d;--suelo:#12281a;--luz:#ffd27a}
+.fh-mazm{--techo:#12281a;--suelo:#21100c;--luz:#ff9a5c}
 .fh-tira{max-width:1240px;margin:0 auto;padding:0 18px clamp(48px,7vw,96px);display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .fh-home .shot{margin:0;border:0;outline:0;box-shadow:none;border-radius:8px;overflow:hidden;background:#0b0b0b;padding:0}
 .fh-home .shot img{display:block;width:100%;height:100%;object-fit:cover}
@@ -70,12 +71,6 @@
 .fh-band p{color:#e6d9cb;font-size:1.1rem;margin:0 0 .8em}
 .fh-band b{font-family:var(--display);font-size:1.35rem;margin-right:.35em}
 .fh-b1 b{color:#8fb6ff}.fh-b2 b{color:#ff8d74}
-/* capturas con interfaz */
-.fh-gal{background:#17120f;padding:clamp(56px,8vw,110px) 0}
-.fh-gal-g{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
-.fh-gal-g .shot:nth-child(1){grid-column:1/-1}
-.fh-gal-g .shot:nth-child(n+2){grid-column:span 2;aspect-ratio:16/10}
-.fh-gal p{color:#b9ad9c;max-width:64ch;margin:1.1em 0 0}
 /* descarga */
 .fh-dls{padding:clamp(60px,9vw,130px) 0;background:linear-gradient(180deg,rgba(23,18,15,.94),rgba(23,18,15,.7) 40%,rgba(17,14,11,.96)),url(/assets/img/juego/valle.webp?v=1) center/cover}
 .fh-dls-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px)}
@@ -116,13 +111,10 @@
   .fh-piso-tx{margin-top:-110px}
   .fh-tira{grid-template-columns:1fr 1fr}
   .fh-tira .shot:first-child{grid-column:1/-1}
-  .fh-gal-g{grid-template-columns:1fr}
-  .fh-gal-g .shot:nth-child(n){grid-column:1/-1;aspect-ratio:auto}
   .fh-top .btn,.fh-top .fh-gplay{flex:1 1 220px;justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){.fh-top-v{display:none}}
 @media(min-width:861px){.fh-top-v{object-position:center 30%}}
 .fh-home .fh-foot{margin-top:0}
 .fh-home .fh-dl-meta{font-family:var(--body);font-size:1rem;letter-spacing:0;text-transform:none}
-.fh-gal-g .shot img{object-position:50% 0}
 @media(max-width:860px) and (prefers-reduced-motion:no-preference){.fh-top{background-image:none}.fh-top-v{height:78%;-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}}

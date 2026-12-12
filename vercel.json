@@ -84,8 +84,18 @@
       "permanent": false
     },
     {
+      "source": "/multimedia",
+      "destination": "/#trailer",
+      "permanent": false
+    },
+    {
+      "source": "/multimedia/",
+      "destination": "/#trailer",
+      "permanent": false
+    },
+    {
       "source": "/descargar/multimedia/:archivo",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/marketing-2026-12-05/:archivo",
+      "destination": "/#trailer",
       "permanent": false
     }
   ]

@@ -175,15 +175,9 @@ ul.rune li::before{content:"";position:absolute;left:.15rem;top:.55em;width:8px;
 .r-azul{color:#6bb0ff}.r-morado{color:#c488ff}.r-naranja{color:#ff9a3a}
 
 /* música */
-.tracks{display:grid;gap:10px}
-.track{display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,.2));border:1px solid var(--iron);padding:.7rem .9rem;border-radius:3px}
-.track b{font-family:var(--display);letter-spacing:.06em;color:var(--gold-hi);display:block}
-.track span{font-size:.85rem;color:var(--muted)}
 .play{flex:none;width:46px;height:46px;border-radius:50%;cursor:pointer;border:2px solid #2a1704;color:#2a1704;font-size:1.05rem;
   background:radial-gradient(circle at 35% 30%,#fbe6a8,#d6a64f 55%,#8a5f1f);box-shadow:0 0 0 1px #000,0 4px 10px rgba(0,0,0,.6)}
 .play[aria-pressed=true]{background:radial-gradient(circle at 35% 30%,#ffb28a,#e0662c 55%,#8e1d14);color:#fff}
-.track .bar{height:6px;background:#000;border:1px solid var(--iron);border-radius:3px;overflow:hidden;flex:1;min-width:60px}
-.track .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ember),var(--gold))}
 
 /* galería */
 .gallery{columns:3 280px;column-gap:14px}

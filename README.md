@@ -5,16 +5,16 @@ inicio con la información y capturas reales, y la sección **Avances** con un i
 
 - Se despliega en Vercel directamente desde esta carpeta (raíz del repositorio).
 - Cada `git push` a `main` publica una versión nueva.
-- Todo el material (capturas, iconos, música) es propio del proyecto.
+- Todo el material (capturas, iconos, vídeo) es propio del proyecto.
 
 ## Estructura
 
 ```
-index.html              inicio (qué es, clases, duelo, mundo, sistemas, plataformas, música, galería)
+index.html              inicio (qué es, tráiler, clases, mundo y tierras de cada raza, descargar, avances)
 avances/index.html      índice de informes (se regenera con tools/add_report.py)
 avances/reports.json    datos de los informes (título, fecha, resumen, portada, estado)
 avances/<slug>/         un informe: index.html + img/
-assets/                 css, js, fuentes (autoalojadas), imágenes, audio
+assets/                 css, js, fuentes (autoalojadas), imágenes, vídeo
 tools/add_report.py     añade o actualiza un informe
 tools/add_changelog.py  genera /changelog/ desde las notas de versión del juego
 tools/audit.py          auditoría de privacidad (obligatoria antes de cada push)
