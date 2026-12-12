@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cada tierra con su música · Forjaz</title>
+<meta name="description" content="Tres zonas de nacimiento estrenan música propia y el paso de un lugar a otro ya no tiene cortes. Se pueden escuchar aquí.">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="/assets/img/icon-192.png?v=2" type="image/png">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<style>
+
+
+
+/* Diseño: libro de forja oscuro. Una columna de lectura, cabeceras de sección como placas de hierro con remache, estado por color de brasa. */
+:root{
+  color-scheme: dark;
+  --bg:#110f0d; --panel:#1b1814; --panel-2:#231f1a; --line:#3a3128; --fg:#e9e1d4; --muted:#a99c89;
+  --gold:#d6a64f; --ember:#e0662c; --ok:#6fbf73; --verif:#6aa7d8; --pend:#e3b341; --curso:#e0662c;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 48px;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto}
+a{color:var(--gold)}
+header.hero{margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding-top:calc(env(safe-area-inset-top, 0px) + 2.2rem);padding-bottom:1.6rem;
+  background:radial-gradient(120% 80% at 50% 0%, #3a1f10 0%, var(--bg) 70%);margin-left:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)))}
+header.hero .wrap{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+h1{font-family:var(--display);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;margin:.3rem 0 .6rem;color:var(--gold);text-wrap:balance}
+h2{font-family:var(--display);font-size:1.35rem;line-height:1.25;margin:0;color:var(--gold);text-wrap:balance}
+h3{font-family:var(--display);font-size:1.05rem;color:var(--fg);margin:1.4rem 0 .4rem;letter-spacing:.02em}
+p{margin:.5rem 0}
+.lead{color:var(--muted);max-width:65ch}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:1.2rem}
+.summary div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem}
+.summary b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--fg)}
+.summary span{font-size:.85rem;color:var(--muted)}
+nav.toc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:1.4rem 0}
+nav.toc h2{font-size:1rem;margin-bottom:.5rem}
+nav.toc ol{margin:0;padding-left:1.4rem;columns:2 260px;column-gap:1.6rem}
+nav.toc li{break-inside:avoid;margin:.15rem 0}
+nav.toc a{text-decoration:none;color:var(--fg)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--gold);text-decoration:underline}
+.tag{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px;border-radius:3px;margin-left:.35rem;vertical-align:2px;border:1px solid currentColor}
+.t-ok{color:var(--ok)} .t-ver{color:var(--verif)} .t-pend{color:var(--pend)}
+section{margin-top:2.6rem;scroll-margin-top:12px}
+.plate{display:flex;align-items:center;gap:.7rem;padding:.65rem .9rem;background:linear-gradient(180deg,#2a241d,#1d1915);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px}
+.plate .rivet{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2d18c,#7a5a24);flex:none}
+.plate .num{font-family:var(--mono);color:var(--muted);font-size:.8rem;margin-left:auto}
+.estado{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:1rem 0}
+.estado>div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:.6rem .85rem;min-width:0}
+.estado h4{margin:0 0 .3rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.estado ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+.estado li{margin:.2rem 0}
+.c-ok{--c:var(--ok)} .c-ver{--c:var(--verif)} .c-pend{--c:var(--pend)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin:.8rem 0}
+figure{margin:0 0 10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+.gal figure{margin:0}
+figure img{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.84rem;color:var(--muted);padding:.45rem .6rem;line-height:1.4}
+.tbl{overflow-x:auto;margin:.8rem 0;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel-2);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin:.6rem 0}
+.cats span{background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:.15rem .7rem;font-size:.88rem}
+.cats span.star{border-color:var(--ember);color:#f2b48f}
+.note{border-left:3px solid var(--verif);background:var(--panel);padding:.6rem .9rem;border-radius:0 6px 6px 0;margin:.8rem 0;font-size:.95rem}
+.banner{background:#2a1a0f;border:1px solid var(--ember);border-radius:6px;padding:.7rem .9rem;margin:.4rem 0 .8rem;max-width:70ch}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+
+.oir{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--ember);border-radius:6px;padding:.6rem .9rem;margin:.9rem 0}.oir span{font-family:var(--display);color:var(--gold)}.oir audio{flex:1 1 240px;min-width:0;width:100%;height:40px}
+</style>
+<style>
+.fh-nav{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.fh-nav .fh-in,.fh-foot .fh-in{max-width:1120px;margin:0 auto;padding:0 18px}
+.fh-nav .fh-in{display:flex;align-items:center;gap:14px;height:100%}
+.fh-foot{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:3rem}
+body{background-image:none}
+[hidden]:not([hidden=until-found i]){display:none!important}
+img{max-width:100%}
+</style>
+</head><body>
+<div class="fh-nav"><div class="fh-in">
+  <a class="fh-brand" href="/"><img src="/assets/img/icon-192.png?v=2" alt="" width="38" height="38"><span>Forjaz</span></a>
+  <button class="fh-burger" aria-expanded="false" aria-controls="menu">MENÚ</button>
+  <nav class="fh-links" id="menu" aria-label="Principal">
+    <a href="/#juego">El juego</a><a href="/clases/">Clases</a><a href="/#mundo">Mundo</a><a href="/#arena">Arena</a><a href="/#oficios">Oficios y comercio</a><a href="/#descargar">Descargar</a><a href="/probar/">Probar en Play</a><a href="/#galeria">Galería</a><a href="/multimedia/">Multimedia</a><a href="/avances/" aria-current="page">Avances</a><a href="/changelog/">Changelog</a><a href="/discord/" target="_blank" rel="noopener"><svg viewBox="0 0 127.14 96.36" width="17" height="13" aria-hidden="true" style="vertical-align:-1px;margin-right:6px"><path fill="#8c9bff" d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></svg>Discord</a>
+  </nav>
+</div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">Forjaz · informe de la sesión · 11-dic-2026, noche</div><h1>Cada tierra con su música</h1>
+<div class="banner">Informe anterior: <a href="https://forjaz.app/avances/noche-11/">Noche del 11</a>.</div>
+<p class="lead">Tres zonas de nacimiento estrenan música propia: lenta, suave y misteriosa, pensada para acompañar mientras exploras y subes de nivel. Y al caminar de un lugar a otro, una melodía se va mientras llega la siguiente.</p>
+<div class="summary"><div><b>3</b><span>músicas nuevas</span></div><div><b>4</b><span>razas que las estrenan</span></div><div><b>6 s</b><span>de paso suave entre lugares</span></div></div></div></header>
+<div class="wrap"><nav class="toc"><h2>Índice</h2><ol><li><a href="#z1">Ruinas de Kalanik</a></li><li><a href="#z2">Hondonada del Cuerno Helado</a></li><li><a href="#z3">Umbría de Velaluna</a></li><li><a href="#z4">De un lugar a otro sin cortes</a></li></ol></nav>
+<section id="z1"><div class="plate"><span class="rivet"></span><h2>Ruinas de Kalanik</h2><span class="num">itches</span></div><p>La tierra de los itches suena a marimba y viento al pie del volcán Ahkúl. Es una versión pausada, para recorrer las ruinas sin prisa.</p>
+<div class="oir"><span>Escúchala</span><audio controls loop preload="none" src="/assets/audio/ruinas-de-kalanik.mp3"></audio></div><figure><img src="img/musica_kalanik.jpg" alt="El templo de Kalanik y el volcán Ahkúl." loading="lazy"><figcaption>El templo de Kalanik y el volcán Ahkúl.</figcaption></figure></section>
+<section id="z2"><div class="plate"><span class="rivet"></span><h2>Hondonada del Cuerno Helado</h2><span class="num">nórdicos</span></div><p>Cuerdas antiguas, tambores lentos y muy poco canto para los nórdicos. Suena a nieve, a hoguera y a montaña, no a guerra.</p>
+<div class="oir"><span>Escúchala</span><audio controls loop preload="none" src="/assets/audio/cuerno-helado.mp3"></audio></div><figure><img src="img/musica_cuerno_helado.jpg" alt="El campamento nórdico bajo los picos nevados." loading="lazy"><figcaption>El campamento nórdico bajo los picos nevados.</figcaption></figure></section>
+<section id="z3"><div class="plate"><span class="rivet"></span><h2>Umbría de Velaluna</h2><span class="num">umbríos y no muertos</span></div><p>Umbríos y no muertos nacen en el mismo lugar, unos en el bosque y otros en la cripta que hay debajo, así que comparten una música oscura y tranquila.</p>
+<div class="oir"><span>Escúchala</span><audio controls loop preload="none" src="/assets/audio/umbria-de-velaluna.mp3"></audio></div><figure><img src="img/musica_velaluna.jpg" alt="El campamento umbrío, en lo más cerrado del bosque." loading="lazy"><figcaption>El campamento umbrío, en lo más cerrado del bosque.</figcaption></figure><figure><img src="img/musica_cripta.jpg" alt="La cripta bajo el bosque, donde despiertan los no muertos." loading="lazy"><figcaption>La cripta bajo el bosque, donde despiertan los no muertos.</figcaption></figure></section>
+<section id="z4"><div class="plate"><span class="rivet"></span><h2>De un lugar a otro sin cortes</h2><span class="num">sonido</span></div>
+<p>Al entrar en otra tierra, su música sube poco a poco mientras la anterior se apaga. Si vuelves sobre tus pasos, la melodía sigue por donde la dejaste en lugar de empezar de cero. Los elfos y los humanos conservan la música de siempre del bosque y la ciudad.</p>
+<div class="estado"><div class="c-ok"><h4>Hecho</h4><ul><li>Tres músicas en bucle para las zonas de itches, nórdicos, umbríos y no muertos.</li><li>Paso suave de 6 segundos al caminar entre lugares, y más corto al teletransportarse.</li></ul></div>
+<div class="c-ver"><h4>Verificado</h4><ul><li>Recorrido de entrada a las tres zonas dentro del juego: sin silencios ni saltos de volumen.</li></ul></div>
+<div class="c-pend"><h4>Pendiente</h4><ul><li>Llegará a los jugadores con la próxima versión.</li><li>Afinar el volumen de cada una jugando.</li></ul></div></div></section></div>
+<div class="fh-foot"><div class="fh-in">
+  <b>FORJAZ</b>
+  <p>Juego en desarrollo. Las capturas y textos son del propio proyecto.<br><a href="/avances/">← Todos los avances</a> · <a href="/">Inicio</a></p>
+</div></div>
+<script src="/assets/js/site.js" defer></script>
+</body></html>

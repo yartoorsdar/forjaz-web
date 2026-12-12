@@ -339,5 +339,16 @@
     "summary": "Cinco clases rehechas, 24 armas propias, la raza itzari, seis zonas de nacimiento, el palacio de la cumbre y reyes con traje real.",
     "cover": "img/clase_mago_piromante.jpg",
     "chips": []
+  },
+  {
+    "slug": "musica-11",
+    "short": "Música del 11",
+    "title": "Cada tierra con su música",
+    "date": "11 dic 2026 · noche",
+    "order": "2026-12-11T23",
+    "status": "cerrado",
+    "summary": "Tres zonas de nacimiento estrenan música propia y el paso de un lugar a otro ya no tiene cortes. Se pueden escuchar aquí.",
+    "cover": "img/musica_cuerno_helado.jpg",
+    "chips": []
   }
 ]
