@@ -65,22 +65,22 @@
     },
     {
       "source": "/descargar/android",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/apk-build27/Forjaz_build27.apk",
+      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/apk-build32/Forjaz_build32.apk",
       "permanent": false
     },
     {
       "source": "/descargar/windows",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build29/Forjaz_build29_Windows.zip",
+      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build32/Forjaz_build32_Windows.zip",
       "permanent": false
     },
     {
       "source": "/descargar/windows/",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build29/Forjaz_build29_Windows.zip",
+      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/pc-build32/Forjaz_build32_Windows.zip",
       "permanent": false
     },
     {
       "source": "/descargar/android/",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/apk-build27/Forjaz_build27.apk",
+      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/apk-build32/Forjaz_build32.apk",
       "permanent": false
     },
     {
