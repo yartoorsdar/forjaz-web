@@ -361,5 +361,16 @@
     "summary": "Cuatro comienzos de raza mucho más grandes, con pirámide, casas y cripta que se recorren, y Kalanik convertida en una selva viva con astrónomos, médicos y chamanes.",
     "cover": "img/selva_escalinata.jpg",
     "chips": []
+  },
+  {
+    "slug": "umbria-14dic",
+    "short": "Umbría y 0.14.0",
+    "title": "Umbría, mascotas y la versión 0.14.0",
+    "date": "14 dic 2026 · sesión",
+    "order": "2026-12-14T12",
+    "status": "curso",
+    "summary": "La Umbría de Velaluna, mascotas por modos, marcos de grupo y la versión 0.14.0 (build 32) en la nube.",
+    "cover": "img/kalanik_cima.jpg",
+    "chips": []
   }
 ]
