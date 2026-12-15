@@ -372,5 +372,16 @@
     "summary": "La Umbría de Velaluna, mascotas por modos, marcos de grupo y la versión 0.14.0 (build 32) en la nube.",
     "cover": "img/kalanik_cima.jpg",
     "chips": []
+  },
+  {
+    "slug": "tarde-14",
+    "short": "Tarde del 14",
+    "title": "Tarde del 14 de diciembre",
+    "date": "14 dic 2026 · tarde",
+    "order": "2026-12-14T19",
+    "status": "cerrado",
+    "summary": "Aviso del servidor que se quita, guía y narrador una sola vez, pestaña Mascotas en talentos y catorce iconos propios nuevos.",
+    "cover": "img/iconos.jpg",
+    "chips": []
   }
 ]
