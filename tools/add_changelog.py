@@ -46,8 +46,9 @@ def parse(md: str):
             versions.append(cur); sub = None; continue
         if cur is None or line.strip() in ("", "---"):
             continue
-        if line.startswith("### "):
-            key = line[4:].strip().lower()
+        title = re.match(r"^(?:###\s+(.+?)|\*\*([^*]+)\*\*)\s*$", line)  # «### Nuevo» o «**Nuevo**»
+        if title:
+            key = (title.group(1) or title.group(2)).strip().lower()
             sub = next((g[0] for g in GROUPS if key.startswith(g[0][:5])), None)
             if sub: cur["groups"][sub] = []
             continue
