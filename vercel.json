@@ -54,6 +54,16 @@
   ],
   "redirects": [
     {
+      "source": "/probar",
+      "destination": "/#descargar",
+      "permanent": false
+    },
+    {
+      "source": "/probar/",
+      "destination": "/#descargar",
+      "permanent": false
+    },
+    {
       "source": "/discord",
       "destination": "https://discord.gg/JxncDHetS",
       "permanent": false
@@ -65,7 +75,7 @@
     },
     {
       "source": "/descargar/android",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/apk-build34/Forjaz_build34.apk",
+      "destination": "/#descargar",
       "permanent": false
     },
     {
@@ -80,7 +90,7 @@
     },
     {
       "source": "/descargar/android/",
-      "destination": "https://github.com/yartoorsdar/forjaz-web/releases/download/apk-build34/Forjaz_build34.apk",
+      "destination": "/#descargar",
       "permanent": false
     },
     {

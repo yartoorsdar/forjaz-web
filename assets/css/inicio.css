@@ -94,8 +94,6 @@
 .fh-gplay:active{transform:translateY(1px)}
 .fh-gplay span{display:flex;flex-direction:column;line-height:1.05;font-family:Arial,Helvetica,sans-serif;font-size:1.55rem;font-weight:600;letter-spacing:.01em}
 .fh-gplay small{font-size:.72rem;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
-.fh-apk{margin:.9em 0 0;font-size:.92rem;color:#bfb4a2}
-.fh-apk a{color:#e7c27a}
 .fh-dl-meta{font-weight:600;color:#f3d48a;margin:.8em 0 0}
 .fh-nota{color:#cfc4b2;margin:2em 0 0}
 .fh-home #avances,.fh-home #musica{background:#110e0b;padding:56px 0 20px}
