@@ -274,7 +274,7 @@ CLASES = [
         "extra": {
             "titulo": "Mascotas",
             "texto": [
-                "Hay cuatro familias: <b>Zorro</b>, <b>Lobo</b>, <b>Águila</b> y <b>Quimera</b>. Cada una tiene sus talentos y un ataque especial. Tu primera compañera la consigues en una misión, ganándote la confianza de una bestia salvaje.",
+                "Puedes domar dos familias de bestias: <b>Zorro</b> y <b>Águila</b>. Cada una tiene sus talentos y un ataque especial. Tu primera compañera la consigues en una misión, ganándote la confianza de una bestia salvaje.",
                 "En el <b>establo</b> puedes guardar varias mascotas (hasta cuatro) y cambiar de compañera cuando quieras. Para domar una nueva, primero deja la tuya en el establo. Y con el <b>Silbato del establo</b> lo abres durante un minuto estés donde estés.",
             ],
         },
