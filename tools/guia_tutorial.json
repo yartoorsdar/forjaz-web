@@ -1,0 +1,77 @@
+[
+ {
+  "titulo": "Aprende tus dos oficios",
+  "fotos": [
+   "t:maestro",
+   "n:Brann"
+  ],
+  "pasos": [
+   "Cada personaje aprende <b>dos</b> oficios. Los maestros están en la ciudad de Ellandor: Brann (Herrería), Doran (Joyería), Mirka (Peletería), Ofelia (Sastrería) y Veyra (Alquimia).",
+   "Habla con el maestro y elige aprender el oficio. Allí mismo compras las recetas nuevas."
+  ]
+ },
+ {
+  "titulo": "Minerales y gemas",
+  "fotos": [
+   "o:Mena de cobre"
+  ],
+  "pasos": [
+   "Los pican quienes saben <b>Herrería</b> o <b>Joyería</b>.",
+   "Acércate a la veta, haz clic o tócala y espera a que acabe la barra. Si te mueves o lanzas un hechizo, se corta.",
+   "Las vetas vuelven a salir a los pocos minutos y son tuyas: otro jugador no te las quita."
+  ]
+ },
+ {
+  "titulo": "Hierbas",
+  "fotos": [
+   "o:Baya espinosa"
+  ],
+  "pasos": [
+   "Las recoge quien sabe <b>Alquimia</b>.",
+   "Cada planta pide un nivel de habilidad. Empieza por las de los comienzos y sube hacia las orillas y las ruinas.",
+   "El Pícaro recoge además sus propias plantas de veneno, sin gastar un oficio."
+  ]
+ },
+ {
+  "titulo": "Telas",
+  "fotos": [
+   "c:Bandido del Camino Roto"
+  ],
+  "pasos": [
+   "No crecen en el suelo: las sueltan los <b>humanoides</b>, como los bandidos.",
+   "Con <b>Sastrería</b> aparecen bastante más a menudo.",
+   "Cuanto más nivel tiene el enemigo, mejor es la tela: lino, lana, seda."
+  ]
+ },
+ {
+  "titulo": "Pieles y cueros",
+  "fotos": [
+   "c:Lobo gris",
+   "c:Jabalí"
+  ],
+  "pasos": [
+   "Hace falta <b>Peletería</b>.",
+   "Derrota a una bestia, recoge todo su botín y vuelve a interactuar con el cuerpo para desollarlo."
+  ]
+ },
+ {
+  "titulo": "Fabrica",
+  "fotos": [
+   "t:oficios"
+  ],
+  "pasos": [
+   "Abre <b>Oficios</b> (tecla K o el menú en el móvil), elige la receta y pulsa fabricar. Algunas piden estar junto a un horno o una forja.",
+   "El color de la receta dice si aún te enseña algo: naranja y amarilla suben la habilidad; gris, ya no."
+  ]
+ },
+ {
+  "titulo": "Pasa de 50",
+  "fotos": [
+   "t:palacio"
+  ],
+  "pasos": [
+   "En la ciudad se llega hasta habilidad 50.",
+   "Sube al palacio de la cumbre y pide la <b>maestría</b> al gran maestro de tu oficio. Con ella llegas hasta 75."
+  ]
+ }
+]
