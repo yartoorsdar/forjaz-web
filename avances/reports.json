@@ -394,5 +394,16 @@
     "summary": "El juego aguanta fluido en teléfonos calientes en las 25 zonas, la lava quema, las paredes ya no se escalan a saltos y las marcas de misión se quitan al usar el objeto.",
     "cover": "/assets/img/hero.webp",
     "chips": []
+  },
+  {
+    "slug": "madrugada-29-dic",
+    "short": "Madrugada del 29 dic",
+    "title": "Guías con buscador y un mundo más claro",
+    "date": "29 dic 2026 · madrugada",
+    "order": "2026-12-29T04",
+    "status": "cerrado",
+    "summary": "La web estrena guías de recursos con buscador, fotos y mapa. En el juego, para la próxima versión: misiones más ágiles, jefes señalados en el mapa, zonas de inicio más seguras y más recolección.",
+    "cover": "img/guia.jpg",
+    "chips": []
   }
 ]
